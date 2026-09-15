@@ -1,0 +1,1443 @@
+date,name,age,sex,race,crime,victimcount,sexvictim,racevictim,county ,state,region,metodo,juvenile,volunteer,federal,deotranacionalidad
+2004,Lorenzo Morris,52,Male,2,Murder,1,1,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2003,Kenneth Charm,37,Male,2,Murder,1,4,Black,Comanche,25,South,Lethal Injection,No,No,No,No
+1987,Elisio Moreno,27,Male,3,Murder,6,6,White,El Paso,31,South,Lethal Injection,No,Yes,No,No
+2001,Timothy McVeigh*,33,Male,1,Murder,168,6,,Oklahoma,8,South,Lethal Injection,No,Yes,Yes,No
+2002,Robert Coulson,33,Male,1,Murder,5,6,White,Harris,31,South,Lethal Injection,No,No,No,No
+1993,David Mason,36,Male,1,Murder,5,6,White,Alameda,4,West,Gas Chamber,No,Yes,No,No
+2009,Marvallous Keene,36,Male,2,Murder,5,6,"2 White, 3 Black",Montgomery,24,Midwest,Lethal Injection,No,No,No,No
+2013,Robert Jones,43,Male,1,Murder,6,6,White,Pima,3,West,Lethal Injection,No,No,No,No
+1990,Charles Coleman,43,Male,1,Murder,4,6,White,Muskogee,25,South,Lethal Injection,No,No,No,No
+2012,Manuel Pardo,56,Male,3,Murder,9,6,"1 White, 8 Latino",Miami-Dade,9,South,Lethal Injection,No,No,No,No
+2013,John Ferguson,65,Male,2,Murder,8,6,"2 White, 6 Black",Miami-Dade,9,South,Lethal Injection,No,No,No,No
+1997,Scott Carpenter,22,Male,4,Murder,1,2,White,McIntosh,25,South,Lethal Injection,No,Yes,No,No
+1999,Tony Fry,23,Male,1,Murder,1,2,White,Chesterfield,33,South,Lethal Injection,No,No,No,No
+1985,Jesse de la Rosa,24,Male,3,Murder,1,2,Asian,Bexar,31,South,Lethal Injection,No,No,No,No
+1992,Stephen Hill,25,Male,1,Murder,1,2,White,Saline,2,South,Lethal Injection,No,No,No,No
+1997,Mario Murphy,25,Male,3,Murder,1,2,White,Virginia Beach City,33,South,Lethal Injection,No,No,No,Yes
+1998,Lance Chandler,25,Male,2,Murder,1,2,White,Halifax,33,South,Lethal Injection,No,No,No,No
+2002,Napoleon Beazley,25,Male,2,Murder,1,2,White,Smith,31,South,Lethal Injection,Yes,No,No,No
+2002,T.J. Jones,25,Male,2,Murder,1,2,White,Gregg,31,South,Lethal Injection,Yes,No,No,No
+2007,Elijah Page,25,Male,1,Murder,1,2,White,Lawrence,29,Midwest,Lethal Injection,No,Yes,No,No
+2000,Douglas Thomas,26,Male,1,Murder,2,2,White,Middlesex,33,South,Lethal Injection,Yes,No,No,No
+1987,Edward Johnson,26,Male,2,Murder,1,2,White,Leake,18,South,Gas Chamber,No,No,No,No
+1993,Ruben Cantu,26,Male,3,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,Yes,No,No,No
+1999,James Rich,26,Male,1,Murder,1,2,White,Greene,20,South,Lethal Injection,No,Yes,No,No
+1999,Aaron Foust,26,Male,1,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,Yes,No,No
+1987,Connie Evans,27,Male,2,Murder,1,2,Asian,Hinds,18,South,Gas Chamber,No,No,No,No
+1995,Nelson Shelton,27,Male,1,Murder,1,2,White,New Castle,7,South,Lethal Injection,No,Yes,No,No
+1999,Jason Joseph,27,Male,2,Murder,1,2,Black,Portsmouth City,33,South,Lethal Injection,No,No,No,No
+2002,Daniel Reneau,27,Male,1,Murder,1,2,White,Kerr,31,South,Lethal Injection,No,No,No,No
+2006,Justin Fuller,27,Male,2,Murder,1,2,White,Smith,31,South,Lethal Injection,No,No,No,No
+2015,Daniel Lopez,27,Male,3,Murder,1,2,White,Nueces,31,South,Lethal Injection,No,Yes,No,No
+2006,Lamont Reese,28,Male,2,Murder,3,2,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+1984,Ivon Stanley,28,Male,2,Murder,1,2,White,Decatur,10,South,Electrocution,No,No,No,No
+1985,Charles Rumbaugh,28,Male,1,Murder,1,2,White,Potter,31,South,Lethal Injection,Yes,Yes,No,No
+1987,Elliot Johnson,28,Male,2,Murder,1,2,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+1989,Sean Flannagan,28,Male,1,Murder,1,2,White,Clark,23,West,Lethal Injection,No,Yes,No,No
+1999,Willie Sullivan,28,Male,2,Murder,1,2,White,Kent,7,South,Lethal Injection,No,No,No,No
+2000,Ponchai Wilkerson,28,Male,2,Murder,1,2,Asian,Harris,31,South,Lethal Injection,No,No,No,No
+2000,Lonnie Weeks,28,Male,2,Murder,1,2,Latino,Prince William,33,South,Lethal Injection,No,No,No,No
+2000,Bobby Ramdass,28,Male,2,Murder,1,2,,Fairfax,33,South,Lethal Injection,No,No,No,No
+2003,Henry Dunn,28,Male,2,Murder,1,2,Latino,Smith,31,South,Lethal Injection,No,No,No,No
+2004,Adremy Dennis,28,Male,2,Murder,1,2,White,Summit,24,Midwest,Lethal Injection,No,No,No,No
+2007,Vincent Gutierrez,28,Male,3,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2009,Reginald Blanton,28,Male,2,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2012,Shannon Johnson,28,Male,2,Murder,1,2,Black,New Castle,7,South,Lethal Injection,No,Yes,No,No
+1998,Reginald Powell,29,Male,2,Murder,2,2,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+1998,Ronald Fitzgerald,29,Male,2,Murder,2,2,Black,Pittsylvania,33,South,Lethal Injection,No,No,No,No
+1999,Arthur Jenkins,29,Male,1,Murder,2,2,White,Warren,33,South,Lethal Injection,No,No,No,No
+2002,Gerald Tigner,29,Male,2,Murder,2,2,Black,McLennan,31,South,Lethal Injection,No,No,No,No
+1986,Charles Bass,29,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1993,Richard Wilkerson,29,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1996,Jeffery Sloan,29,Male,1,Murder,1,2,White,Clay,17,Midwest,Lethal Injection,No,No,No,No
+1998,Kevin Cardwell,29,Male,2,Murder,1,2,Black,Henrico,33,South,Lethal Injection,No,No,No,No
+2000,Jessy San Miguel,29,Male,3,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2002,Johnny Martinez,29,Male,3,Murder,1,2,White,Nueces,31,South,Lethal Injection,No,No,No,No
+2003,Cedric Ransom,29,Male,2,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2004,Marcus Cotton,29,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2008,Heliberto Chi,29,Male,3,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,Yes
+2008,Joseph Ries,29,Male,1,Murder,1,2,White,Hopkins,31,South,Lethal Injection,No,No,No,No
+2012,Beunka Adams,29,Male,2,Murder,1,2,White,Cherokee,31,South,Lethal Injection,No,No,No,No
+2013,Richard Cobb,29,Male,1,Murder,1,2,White,Cherokee,31,South,Lethal Injection,No,No,No,No
+2013,Andrew Lackey,29,Male,1,Murder,1,2,White,Limestone,1,South,Lethal Injection,No,Yes,No,No
+1979,John Spenkelink,30,Male,1,Murder,1,2,White,Leon,9,South,Electrocution,No,No,No,No
+1984,John Taylor,30,Male,2,Murder,1,2,White,Jefferson Parish,15,South,Electrocution,No,No,No,No
+1984,Arthur Goode,30,Male,1,Murder,1,2,White,Lee,9,South,Electrocution,No,No,No,No
+1984,Linwood Briley,30,Male,2,Murder,1,2,White,Richmond City,33,South,Electrocution,No,No,No,No
+1986,Larry Smith,30,Male,2,Murder,1,2,White,El Paso,31,South,Lethal Injection,No,No,No,No
+1990,Johnny Anderson,30,Male,1,Murder,1,2,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+1990,Dalton Prejean,30,Male,2,Murder,1,2,White,Lafayette Parish,15,South,Electrocution,Yes,No,No,No
+1991,Derick Peterson,30,Male,2,Murder,1,2,White,Hampton City,33,South,Electrocution,No,No,No,No
+1996,Gregory Beaver,30,Male,1,Murder,1,2,White,Prince George,33,South,Lethal Injection,No,No,No,No
+1997,Dorsie Johnson,30,Male,2,Murder,1,2,White,Scurry,31,South,Lethal Injection,No,No,No,No
+1997,Irineo Montoya,30,Male,3,Murder,1,2,White,Cameron,31,South,Lethal Injection,No,No,No,Yes
+1999,Robert Atworth,30,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,Yes,No,No
+2004,Dominique Green,30,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2004,Demarco McCullum,30,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2004,Frederick McWilliams,30,Male,2,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+2004,Anthony Fuentes,30,Male,3,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2008,Robert Yarbrough,30,Male,2,Murder,1,2,White,Mecklenburg,33,South,Lethal Injection,No,No,No,No
+1993,Westley Dodd,31,Male,1,Murder,3,2,White,Clark,34,West,Hanging,No,Yes,No,No
+2003,Riley Noel,31,Male,2,Murder,3,2,Black,Pulaski,2,South,Lethal Injection,No,No,No,No
+2003,Bryan Toles,31,Male,2,Murder,2,2,Black,Comanche,25,South,Lethal Injection,No,No,No,No
+1983,Robert Williams,31,Male,2,Murder,1,2,Black,East Baton Rouge Parish,15,South,Electrocution,No,No,No,No
+1987,Benjamin Berry,31,Male,1,Murder,1,2,White,Jefferson Parish,15,South,Electrocution,No,No,No,No
+1993,Curtis Harris,31,Male,2,Murder,1,2,White,Brazos,31,South,Lethal Injection,Yes,No,No,No
+1993,Joseph Wise,31,Male,2,Murder,1,2,White,Mecklenburg,33,South,Electrocution,No,No,No,No
+1995,Nicholas Ingram,31,Male,1,Murder,1,2,White,Cobb,10,South,Electrocution,No,No,No,Yes
+1995,Herman Barnes,31,Male,2,Murder,1,2,White,Hampton City,33,South,Lethal Injection,No,No,No,No
+1998,Johnile DuBois,31,Male,2,Murder,1,2,White,Fairfax,33,South,Lethal Injection,No,No,No,No
+1999,Jose De La Cruz,31,Male,3,Murder,1,2,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+1999,David Rocheville,31,Male,1,Murder,1,2,White,Spartanburg,28,South,Lethal Injection,No,No,No,No
+2000,Stacey Lawton,31,Male,2,Murder,1,2,White,Smith,31,South,Lethal Injection,No,No,No,No
+2001,Dion Smallwood,31,Male,4,Murder,1,2,Latino,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,Thomas Akers,31,Male,1,Murder,1,2,White,Franklin,33,South,Lethal Injection,No,Yes,No,No
+2001,Emerson Rudd,31,Male,2,Murder,1,2,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+2003,Walanzo Robinson,31,Male,2,Murder,1,2,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2003,Robbie Lyons,31,Male,2,Murder,1,2,White,Forsyth,20,South,Lethal Injection,No,No,No,No
+2005,Richard Cartwright,31,Male,1,Murder,1,2,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+2006,Robert Neville,31,Male,1,Murder,1,2,Native American,Tarrant,31,South,Lethal Injection,No,No,No,No
+2006,Mauriceo Brown,31,Male,2,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2010,Joshua Maxwell,31,Male,1,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+1995,Robert Murray,32,Male,2,Murder,2,2,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+2008,Leon Dorsey,32,Male,2,Murder,2,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2009,Michael DeLozier,32,Male,1,Murder,2,2,White,McCurtain,25,South,Lethal Injection,No,No,No,No
+2011,Milton Mathis,32,Male,2,Murder,2,2,"1 White, 1 Black",Fort Bend,31,South,Lethal Injection,No,No,No,No
+1993,Danny Harris,32,Male,2,Murder,1,2,White,Brazos,31,South,Lethal Injection,No,No,No,No
+1993,Anthony Cook,32,Male,1,Murder,1,2,White,Matagorda,31,South,Lethal Injection,No,Yes,No,No
+1994,Walter Williams,32,Male,2,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+1995,Dana Edmonds,32,Male,2,Murder,1,2,White,Danville City,33,South,Lethal Injection,No,No,No,No
+1999,Thomas Royal,32,Male,2,Murder,1,2,Black,Hampton City,33,South,Lethal Injection,No,No,No,No
+2000,James Richardson,32,Male,2,Murder,1,2,White,Navarro,31,South,Lethal Injection,No,No,No,No
+2000,Kevin Young,32,Male,2,Murder,1,2,White,Anderson,28,South,Lethal Injection,No,No,No,No
+2001,David Goff,32,Male,2,Murder,1,2,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2002,Ronford Styron,32,Male,1,Murder,1,2,White,Liberty,31,South,Lethal Injection,No,No,No,No
+2003,Granville Riddle,32,Male,1,Murder,1,2,White,Potter,31,South,Lethal Injection,No,No,No,No
+2004,Raymond Rowsey,32,Male,1,Murder,1,2,White,Alamance,20,South,Lethal Injection,No,No,No,No
+2004,Andrew Flores,32,Male,3,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2005,Herman Ashworth,32,Male,1,Murder,1,2,White,Licking,24,Midwest,Lethal Injection,No,Yes,No,No
+2005,Ronald Howard,32,Male,2,Murder,1,2,White,Travis,31,South,Lethal Injection,No,No,No,No
+2006,Clyde Smith,32,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2007,John Amador,32,Male,3,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2009,Darwin Brown,32,Male,2,Murder,1,2,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2009,Khristian Oliver,32,Male,2,Murder,1,2,White,Nacogdoches,31,South,Lethal Injection,No,No,No,No
+2011,Lee Taylor,32,Male,1,Murder,1,2,Black,Bowie,31,South,Lethal Injection,No,No,No,No
+1996,John Joubert,33,Male,1,Murder,2,2,White,Lancaster,21,Midwest,Electrocution,No,No,No,No
+2011,Martin Robles,33,Male,3,Murder,2,2,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+1983,John Evans,33,Male,1,Murder,1,2,White,Mobile,1,South,Electrocution,No,No,No,No
+1985,James Raulerson,33,Male,1,Murder,1,2,White,Duval,9,South,Electrocution,No,No,No,No
+1987,Wayne Ritter,33,Male,1,Murder,1,2,White,Mobile,1,South,Electrocution,No,No,No,No
+1990,Mikel Derrick,33,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1992,Ricky Lee Grubbs,33,Male,1,Murder,1,2,White,St. Francois,17,Midwest,Lethal Injection,No,No,No,No
+1993,Christopher Burger,33,Male,1,Murder,1,2,White,Liberty,10,South,Electrocution,Yes,No,No,No
+1994,Freddie Webb,33,Male,2,Murder,1,2,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+1994,Stephen Nethery,33,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1995,Clifton Russell,33,Male,1,Murder,1,2,White,Taylor,31,South,Lethal Injection,No,No,No,No
+1995,Bernard Amos,33,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1997,Patrick Rogers,33,Male,2,Murder,1,2,White,Collin,31,South,Lethal Injection,No,No,No,No
+1998,Clifford Boggess,33,Male,1,Murder,1,2,White,Clay,31,South,Lethal Injection,No,No,No,No
+1999,Robert Walls,33,Male,1,Murder,1,2,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2000,Juan Soria,33,Male,3,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2001,Gerald Mitchell,33,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,Yes,No,No,No
+2002,Javier Medina,33,Male,3,Murder,1,2,Latino,Dallas,31,South,Lethal Injection,No,No,No,Yes
+2003,Alva Curry,33,Male,2,Murder,1,2,Latino,Travis,31,South,Lethal Injection,No,No,No,No
+2004,David Hocker,33,Male,1,Murder,1,2,White,Henry,1,South,Lethal Injection,No,Yes,No,No
+2005,James Porter,33,Male,1,Murder,1,2,Latino,Bowie,31,South,Lethal Injection,No,Yes,No,No
+2005,Shawn Humphries,33,Male,1,Murder,1,2,White,Greenville,28,South,Lethal Injection,No,No,No,No
+2006,Donell Jackson,33,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2006,Willie Shannon,33,Male,2,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+2006,John Schmitt,33,Male,1,Murder,1,2,Black,Chesterfield,33,South,Lethal Injection,No,No,No,No
+2007,Jonathan Moore,33,Male,1,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2012,Yokamon Hearn,33,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2014,Ray Jasper,33,Male,2,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2015,Licho Escamilla,33,Male,3,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2016,Adam Ward,33,Male,1,Murder,1,2,White,Hunt,31,South,Lethal Injection,No,No,No,No
+1993,Carl Kelly,34,Male,2,Murder,2,2,White,McLennan,31,South,Lethal Injection,No,No,No,No
+1997,Robert Madden,34,Male,1,Murder,2,2,White,Leon,31,South,Lethal Injection,No,No,No,No
+2006,Jaime Elizalde,34,Male,3,Murder,2,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+2009,Thomas Ivey,34,Male,2,Murder,2,2,White,Orangeburg,28,South,Lethal Injection,No,No,No,No
+1984,James Henry,34,Male,2,Murder,1,2,Black,Orange,9,South,Electrocution,No,No,No,No
+1987,Joseph Starvaggi,34,Male,1,Murder,1,2,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+1989,Alton Waye,34,Male,2,Murder,1,2,White,Brunswick,33,South,Electrocution,No,No,No,No
+1994,Warren Bridge,34,Male,1,Murder,1,2,White,Galveston,31,South,Lethal Injection,No,No,No,No
+1995,Fletcher Mann,34,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1996,Walter Correll,34,Male,1,Murder,1,2,White,Franklin,33,South,Lethal Injection,No,No,No,No
+1997,Kenneth Ransom,34,Male,2,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+1998,David Castillo,34,Male,3,Murder,1,2,Latino,Hidalgo,31,South,Lethal Injection,No,No,No,No
+2003,Daniel Revilla,34,Male,1,Murder,1,2,Latino,Jackson,25,South,Lethal Injection,No,No,No,No
+2003,Juan Chavez,34,Male,3,Murder,1,2,Latino,Dallas,31,South,Lethal Injection,No,No,No,No
+2003,William Jones,34,Male,2,Murder,1,2,Black,Wake,20,South,Lethal Injection,No,No,No,No
+2005,Timothy Carr,34,Male,1,Murder,1,2,White,Monroe,10,South,Lethal Injection,No,No,No,No
+2008,Dale Bishop,34,Male,1,Murder,1,2,White,Lee,18,South,Lethal Injection,No,No,No,No
+2009,Yosvanis Valle,34,Male,3,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,Yes
+2009,Robert Thompson,34,Male,2,Murder,1,2,,Harris,31,South,Lethal Injection,No,No,No,No
+2010,Franklin Alix,34,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2015,Manuel Garza,34,Male,3,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2001,Mark Fowler,35,Male,1,Murder,3,2,"2 White, 1 Asian",Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,Billy Fox,35,Male,1,Murder,3,2,"2 White, 1 Asian",Oklahoma,25,South,Lethal Injection,No,No,No,No
+1997,Eric Schneider,35,Male,1,Murder,2,2,White,Jefferson,17,Midwest,Lethal Injection,No,No,No,No
+1987,Billy Mitchell,35,Male,2,Murder,1,2,White,Worth,10,South,Electrocution,No,No,No,No
+1993,Martsay Bolder,35,Male,2,Murder,1,2,Black,Randolph,17,Midwest,Lethal Injection,No,No,No,No
+1994,Robert Drew,35,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,John Brown,35,Male,1,Murder,1,2,White,Orleans Parish,15,South,Lethal Injection,No,No,No,No
+1998,Ronald Watkins,35,Male,2,Murder,1,2,White,Pittsylvania,33,South,Lethal Injection,No,No,No,No
+1999,Karl LaGrand,35,Male,1,Murder,1,2,White,Pima,3,West,Lethal Injection,No,No,No,Yes
+1999,Joesph Parsons,35,Male,1,Murder,1,2,White,Iron,32,West,Lethal Injection,No,Yes,No,No
+2002,Monty Delk,35,Male,1,Murder,1,2,White,Anderson,31,South,Lethal Injection,No,No,No,No
+2002,Stanley Baker,35,Male,1,Murder,1,2,White,Brazos,31,South,Lethal Injection,No,No,No,No
+2003,Keith Clay,35,Male,2,Murder,1,2,,Harris,31,South,Lethal Injection,No,No,No,No
+2003,Joseph Bates,35,Male,1,Murder,1,2,White,Yadkin,20,South,Lethal Injection,No,No,No,No
+2004,Lawrence Colwell,35,Male,1,Murder,1,2,White,Clark,23,West,Lethal Injection,No,Yes,No,No
+2013,Carroll Parr,35,Male,2,Murder,1,2,Latino,McLennan,31,South,Lethal Injection,No,No,No,No
+2015,Juan Garcia,35,Male,3,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+2016,James Freeman,35,Male,1,Murder,1,2,White,Wharton,31,South,Lethal Injection,No,No,No,No
+2005,Richard Longworth,36,Male,1,Murder,2,2,White,Spartanburg,28,South,Lethal Injection,No,No,No,No
+1977,Gary Gilmore,36,Male,1,Murder,1,2,White,Utah,32,West,Firing Squad,No,Yes,No,No
+1983,Robert Sullivan,36,Male,1,Murder,1,2,White,Miami-Dade,9,South,Electrocution,No,No,No,No
+1989,Henry Willis,36,Male,2,Murder,1,2,White,Berrien,10,South,Electrocution,No,No,No,No
+1989,Leo Edwards,36,Male,2,Murder,1,2,Black,Hinds,18,South,Gas Chamber,No,No,No,No
+1993,Thomas Stevens,36,Male,1,Murder,1,2,White,Liberty,10,South,Electrocution,No,No,No,No
+1996,Joe Gonzales,36,Male,3,Murder,1,2,White,Potter,31,South,Lethal Injection,No,Yes,No,No
+1997,Kenneth Gentry,36,Male,1,Murder,1,2,White,Denton,31,South,Lethal Injection,No,No,No,No
+1997,Anthony Westley,36,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Ricky Green,36,Male,1,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1999,Troy Farris,36,Male,1,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1999,Wilford Berry,36,Male,1,Murder,1,2,White,Cuyahoga,24,Midwest,Lethal Injection,No,Yes,No,No
+1999,Carl Chichester,36,Male,2,Murder,1,2,White,Prince William,33,South,Lethal Injection,No,No,No,No
+2000,Shaka Sankofa (Gary Graham),36,Male,2,Murder,1,2,White,Orange,31,South,Lethal Injection,Yes,No,No,No
+2000,Brian Robertson,36,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2002,Ernest Carter,36,Male,2,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2007,Michael Lambert,36,Male,1,Murder,1,2,White,Delaware,13,Midwest,Lethal Injection,No,No,No,No
+2008,Christopher Emmett,36,Male,1,Murder,1,2,White,Danville City,33,South,Lethal Injection,No,No,No,No
+2010,George Jones,36,Male,2,Murder,1,2,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+2011,Jeffrey Motts,36,Male,1,Murder,1,2,White,Greenville,28,South,Lethal Injection,No,Yes,No,No
+2013,John Quintanilla,36,Male,3,Murder,1,2,White,Victoria,31,South,Lethal Injection,No,No,No,No
+1988,Arthur Bishop,37,Male,1,Murder,5,2,White,Salt Lake,32,West,Lethal Injection,No,Yes,No,No
+1999,David Lawrie,37,Male,1,Murder,4,2,White,Kent,7,South,Lethal Injection,No,No,No,No
+2009,Christopher Coleman,37,Male,2,Murder,3,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+1992,James Demouchette,37,Male,2,Murder,2,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2010,Darick Walker,37,Male,2,Murder,2,2,Black,Henrico,33,South,Lethal Injection,No,No,No,No
+1984,Timothy Palmes,37,Male,1,Murder,1,2,White,Duval,9,South,Electrocution,No,No,No,No
+1985,William Vandiver,37,Male,1,Murder,1,2,White,Lake,13,Midwest,Electrocution,No,Yes,No,No
+1986,Kenneth Brock,37,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1990,James Smith,37,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,Yes,No,No
+1992,Robyn Parks,37,Male,2,Murder,1,2,Asian,Oklahoma,25,South,Lethal Injection,No,No,No,No
+1992,Jeffery Griffin,37,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1994,James Holmes,37,Male,1,Murder,1,2,White,Benton,2,South,Lethal Injection,No,No,No,No
+1994,Hoyt Clines,37,Male,1,Murder,1,2,White,Benton,2,South,Lethal Injection,No,No,No,No
+1995,Girvies Davis,37,Male,2,Murder,1,2,White,St. Clair,12,Midwest,Lethal Injection,No,No,No,No
+1996,Joseph Savino,37,Male,1,Murder,1,2,White,Bedford,33,South,Lethal Injection,No,No,No,No
+1997,Bruce Callins,37,Male,2,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1997,Jessel Turner,37,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Michael Lockhart,37,Male,1,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+1998,Milton Griffin-El,37,Male,2,Murder,1,2,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+1998,Delbert Teague,37,Male,1,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1999,Kelvin Malone,37,Male,2,Murder,1,2,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+1999,Walter LaGrand,37,Male,1,Murder,1,2,White,Pima,3,West,Gas Chamber,No,No,No,Yes
+1999,George Quesinberry,37,Male,1,Murder,1,2,White,Chesterfield,33,South,Lethal Injection,No,No,No,No
+2000,David Johnson,37,Male,2,Murder,1,2,Black,Pulaski,2,South,Lethal Injection,No,No,No,No
+2001,Alvin Goodwin,37,Male,1,Murder,1,2,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2001,Stanley Lingar,37,Male,1,Murder,1,2,White,St. Francois,17,Midwest,Lethal Injection,No,No,No,No
+2001,Sebastian Bridges,37,Male,1,Murder,1,2,White,Clark,23,West,Lethal Injection,No,Yes,No,Yes
+2001,Abdullah Hameen,37,Male,2,Murder,1,2,Black,New Castle,7,South,Lethal Injection,No,No,No,No
+2001,Vincent Cooks,37,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2002,Jeffrey Tokar,37,Male,1,Murder,1,2,White,Warren,17,Midwest,Lethal Injection,No,No,No,No
+2002,William Jones,37,Male,1,Murder,1,2,White,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+2004,Hung Thanh Le,37,Male,5,Murder,1,2,Asian,Oklahoma,25,South,Lethal Injection,No,No,No,Yes
+2005,George Miller,37,Male,2,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2005,Michael Pennington,37,Male,2,Murder,1,2,White,Comanche,25,South,Lethal Injection,No,No,No,No
+2007,Christopher Newton,37,Male,1,Murder,1,2,White,Richland,24,Midwest,Lethal Injection,No,Yes,No,No
+2010,Vernon Smith,37,Male,2,Murder,1,2,White,Lucas,24,Midwest,Lethal Injection,No,No,No,No
+2010,Mark Brown,37,Male,2,Murder,1,2,White,Mahoning,24,Midwest,Lethal Injection,No,No,No,No
+2011,Johnnie Baston,37,Male,2,Murder,1,2,Asian,Lucas,24,Midwest,Lethal Injection,No,No,No,No
+2013,Jeffery Williams,37,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2013,Arturo Diaz,37,Male,3,Murder,1,2,White,Hidalgo,31,South,Lethal Injection,No,No,No,No
+2005,Kevin Conner,38,Male,1,Murder,3,2,White,Marion,13,Midwest,Lethal Injection,No,Yes,No,No
+2012,Edwin Turner,38,Male,1,Murder,2,2,Black,Forrest,18,South,Lethal Injection,No,No,No,No
+1982,Frank Coppola,38,Male,1,Murder,1,2,White,Newport News City,33,South,Electrocution,No,Yes,No,No
+1984,Ernest Knighton,38,Male,2,Murder,1,2,White,Bossier Parish,15,South,Electrocution,No,No,No,No
+1988,Wayne Felde,38,Male,1,Murder,1,2,White,Caddo Parish,15,South,Electrocution,No,No,No,No
+1991,Lawrence Buxton,38,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1992,Curtis Johnson,38,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1993,Ramon Montoya,38,Male,3,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,Yes
+1994,Richard Beavers,38,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,Yes,No,No
+1994,Denton Crank,38,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1994,David Lawson,38,Male,1,Murder,1,2,White,Cabarrus,20,South,Gas Chamber,No,No,No,No
+1995,Willie Williams,38,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,David Stoker,38,Male,1,Murder,1,2,White,Hale,31,South,Lethal Injection,No,No,No,No
+1997,Flint Hunt,38,Male,2,Murder,1,2,White,Baltimore City,16,South,Lethal Injection,No,No,No,No
+1998,Stephen Wood,38,Male,1,Murder,1,2,White,Greer,25,South,Lethal Injection,No,Yes,No,No
+1999,Darrick Gerlaugh,38,Male,4,Murder,1,2,White,Maricopa,3,West,Lethal Injection,No,No,No,No
+1999,Norman Green,38,Male,2,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2000,Cornelius Goss,38,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2002,John Byrd,38,Male,1,Murder,1,2,White,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2002,Mir Aimal Kasi,38,Male,6,Murder,1,2,White,Fairfax,33,South,Lethal Injection,No,No,No,Yes
+2003,Kia Johnson,38,Male,2,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2005,Troy Kunkle,38,Male,1,Murder,1,2,White,Nueces,31,South,Lethal Injection,No,No,No,No
+2005,Gary Sterling,38,Male,2,Murder,1,2,White,Navarro,31,South,Lethal Injection,No,No,No,No
+2006,Kevin Kincy,38,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2009,Kenneth Morris,38,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2009,Max Payne,38,Male,1,Murder,1,2,White,Cullman,1,South,Lethal Injection,No,No,No,No
+2011,Jeffrey Matthews,38,Male,1,Murder,1,2,White,Cleveland,25,South,Lethal Injection,No,No,No,No
+2011,Christopher Johnson,38,Male,1,Murder,1,2,White,Escambia,1,South,Lethal Injection,No,Yes,No,No
+2014,Michael Wilson,38,Male,2,Murder,1,2,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2014,Lisa Coleman,38,Female,2,Murder,1,2,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2016,Pablo Vasquez,38,Male,3,Murder,1,2,Latino,Hidalgo,31,South,Lethal Injection,No,No,No,No
+1985,Marvin Francois,39,Male,2,Murder,6,2,Black,Miami-Dade,9,South,Electrocution,No,No,No,No
+1993,Charles Stamper,39,Male,2,Murder,3,2,White,Chesterfield,33,South,Electrocution,No,No,No,No
+1992,Robert Harris,39,Male,1,Murder,2,2,White,San Diego,4,West,Gas Chamber,No,No,No,No
+1984,Ronald O'Bryan,39,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1984,Thomas Barefoot,39,Male,1,Murder,1,2,White,Bell,31,South,Lethal Injection,No,No,No,No
+1984,Alpha Stephens,39,Male,2,Murder,1,2,White,Bleckley,10,South,Electrocution,No,No,No,No
+1988,Raymond Landry,39,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1992,Joe Cordova,39,Male,3,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1993,James Red Dog,39,Male,4,Murder,1,2,White,New Castle,7,South,Lethal Injection,No,Yes,No,No
+1993,Joseph Jernigan,39,Male,1,Murder,1,2,White,Navarro,31,South,Lethal Injection,No,No,No,No
+1994,Edward Pickens,39,Male,2,Murder,1,2,Black,Montgomery,2,South,Lethal Injection,No,No,No,No
+1995,Keith Zettlemoyer,39,Male,1,Murder,1,2,White,Dauphin,27,Northeast,Lethal Injection,No,Yes,No,No
+1995,Sylvester Adams,39,Male,2,Murder,1,2,Black,York,28,South,Lethal Injection,No,No,No,No
+1997,Michael George,39,Male,1,Murder,1,2,White,Prince William,33,South,Lethal Injection,No,No,No,No
+1997,Coleman Gray,39,Male,2,Murder,1,2,White,Portsmouth City,33,South,Lethal Injection,No,No,No,No
+1997,Alan Bannister,39,Male,1,Murder,1,2,White,McDonald,17,Midwest,Lethal Injection,No,No,No,No
+1999,George Cordova,39,Male,3,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+1999,Raymond Jones,39,Male,2,Murder,1,2,Asian,Jefferson,31,South,Lethal Injection,No,No,No,No
+2000,James Moreland,39,Male,1,Murder,1,2,White,Henderson,31,South,Lethal Injection,No,No,No,No
+2000,Roger Berget,39,Male,1,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,James Wilkens,39,Male,1,Murder,1,2,White,Smith,31,South,Lethal Injection,No,No,No,No
+2002,Richard Johnson,39,Male,1,Murder,1,2,Black,Jasper,28,South,Lethal Injection,No,No,No,No
+2002,Tracy Hansen,39,Male,1,Murder,1,2,White,Chickasaw,18,South,Lethal Injection,No,No,No,No
+2003,Robert Duckett,39,Male,1,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2003,Edward Hartman,39,Male,1,Murder,1,2,White,Northampton,20,South,Lethal Injection,No,No,No,No
+2003,Joseph Keel,39,Male,1,Murder,1,2,White,Edgecombe,20,South,Lethal Injection,No,No,No,No
+2004,David Hill,39,Male,1,Murder,1,2,White,Georgetown,28,South,Lethal Injection,No,No,No,No
+2004,Dennis Orbe,39,Male,1,Murder,1,2,White,York,33,South,Lethal Injection,No,No,No,No
+2004,Donald Aldrich,39,Male,1,Murder,1,2,Latino,Kerr,31,South,Lethal Injection,No,No,No,No
+2005,Stephen Mobley,39,Male,1,Murder,1,2,White,Hall,10,South,Lethal Injection,No,No,No,No
+2005,Mario Centobie,39,Male,1,Murder,1,2,White,St. Clair,1,South,Lethal Injection,No,Yes,No,No
+2006,Patrick Moody,39,Male,1,Murder,1,2,White,Davidson,20,South,Lethal Injection,No,No,No,No
+2006,William Downs,39,Male,1,Murder,1,2,Black,Aiken,28,South,Lethal Injection,No,Yes,No,No
+2008,Mark Schwab,39,Male,1,Murder,1,2,Latino,Brevard,9,South,Lethal Injection,No,No,No,No
+2011,Billy Alverson,39,Male,2,Murder,1,2,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2011,Frank Garcia,39,Male,3,Murder,1,2,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2006,Richard Thornburg,40,Male,1,Murder,3,2,White,Grady,25,South,Lethal Injection,No,No,No,No
+1995,Hai Hai Vuong,40,Male,5,Murder,2,2,Asian,Jefferson,31,South,Lethal Injection,No,No,No,No
+1982,Charlie Brooks,40,Male,2,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1992,Ricky Rector,40,Male,2,Murder,1,2,White,Conway,2,South,Lethal Injection,No,No,No,No
+1993,Carlos Santana,40,Male,3,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,Yes
+1995,John Fearance,40,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1995,Larry Griffin,40,Male,2,Murder,1,2,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+1995,Carl Johnson,40,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1995,Philip Atkins,40,Male,1,Murder,1,2,Latino,Polk,9,South,Electrocution,No,No,No,No
+1995,James Briddle,40,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1996,Richard Zeitvogel,40,Male,1,Murder,1,2,White,Cole,17,Midwest,Lethal Injection,No,No,No,No
+1997,Gary Burris,40,Male,2,Murder,1,2,Black,Marion,13,Midwest,Lethal Injection,No,No,No,No
+1998,Johnny Pyles,40,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1999,Ronnie Howard,40,Male,2,Murder,1,2,Asian,Greenville,28,South,Lethal Injection,No,No,No,No
+2000,Anthony Bryan,40,Male,1,Murder,1,2,White,Santa Rosa,9,South,Lethal Injection,No,No,No,No
+2001,Marilyn Plantz,40,Female,1,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,Samuel Smith,40,Male,2,Murder,1,2,Black,Callaway,17,Midwest,Lethal Injection,No,No,No,No
+2002,Michael Owsley,40,Male,2,Murder,1,2,Black,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+2007,Calvin Shuler,40,Male,2,Murder,1,2,White,Dorchester,28,South,Lethal Injection,No,No,No,No
+2008,Larry Davis,40,Male,2,Murder,1,2,White,Potter,31,South,Lethal Injection,No,No,No,No
+2010,Samuel Bustamante,40,Male,3,Murder,1,2,Latino,Fort Bend,31,South,Lethal Injection,No,No,No,No
+2013,Ronnie Threadgill,40,Male,2,Murder,1,2,Black,Navarro,31,South,Lethal Injection,No,No,No,No
+1987,Beauford White,41,Male,2,Murder,6,2,Black,Miami-Dade,9,South,Electrocution,No,No,No,No
+2010,Teresa Lewis,41,Female,1,Murder,2,2,White,Pittsylvania,33,South,Lethal Injection,No,No,No,No
+1985,Van Solomon,41,Male,2,Murder,1,2,White,Cobb,10,South,Electrocution,No,No,No,No
+1985,Johnny Witt,41,Male,1,Murder,1,2,White,Volusia,9,South,Electrocution,No,No,No,No
+1995,Noble Mays,41,Male,1,Murder,1,2,White,Wilbarger,31,South,Lethal Injection,No,No,No,No
+1996,John Mills,41,Male,2,Murder,1,2,White,Wakulla,9,South,Electrocution,No,No,No,No
+1997,Dwight Adanandus,41,Male,2,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+1998,Dennis Eaton,41,Male,1,Murder,1,2,White,Fairfax,33,South,Lethal Injection,No,No,No,No
+1999,Robert Vickers,41,Male,1,Murder,1,2,White,Pinal,3,West,Lethal Injection,No,No,No,No
+1999,Ricky Blackmon,41,Male,1,Murder,1,2,White,Shelby,31,South,Lethal Injection,No,No,No,No
+1999,Alvin Crane,41,Male,1,Murder,1,2,White,Ochiltree,31,South,Lethal Injection,No,No,No,No
+1999,Bobby Ross,41,Male,2,Murder,1,2,White,Roger Mills,25,South,Lethal Injection,No,No,No,No
+2000,George Harris,41,Male,2,Murder,1,2,Black,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+2001,Wanda Allen,41,Female,2,Murder,1,2,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,Gerald Bivins,41,Male,1,Murder,1,2,White,Boone,13,Midwest,Lethal Injection,No,Yes,No,No
+2001,Terrance James,41,Male,4,Murder,1,2,White,Muskogee,25,South,Lethal Injection,No,No,No,No
+2001,Jeffrey Tucker,41,Male,1,Murder,1,2,White,Parker,31,South,Lethal Injection,No,No,No,No
+2003,Bobby Cook,41,Male,1,Murder,1,2,White,Anderson,31,South,Lethal Injection,No,No,No,No
+2004,James Allridge,41,Male,2,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2006,William Wyatt,41,Male,2,Murder,1,2,Black,Bowie,31,South,Lethal Injection,No,No,No,No
+2007,Charles Smith,41,Male,1,Murder,1,2,White,Pecos,31,South,Lethal Injection,No,No,No,No
+2010,Kevin Varga,41,Male,1,Murder,1,2,White,Hunt,31,South,Lethal Injection,No,No,No,No
+2010,Billy Galloway,41,Male,1,Murder,1,2,White,Hunt,31,South,Lethal Injection,No,No,No,No
+2010,Donald Wackerly,41,Male,1,Murder,1,2,Asian,Sequoyah,25,South,Lethal Injection,No,No,No,No
+2011,Mark Stroman,41,Male,1,Murder,1,2,Asian,Dallas,31,South,Lethal Injection,No,No,No,No
+2011,Troy Davis,41,Male,2,Murder,1,2,White,Chatham,10,South,Lethal Injection,No,No,No,No
+2012,George Rivas,41,Male,3,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2013,Allen Nicklasson,41,Male,1,Murder,1,2,White,Lafayette,17,Midwest,Lethal Injection,No,No,No,No
+2016,Joshua Bishop,41,Male,1,Murder,1,2,White,Baldwin,10,South,Lethal Injection,No,No,No,No
+1995,Bernard Bolender,42,Male,1,Murder,4,2,"1 White, 3 Latino",Miami-Dade,9,South,Electrocution,No,No,No,No
+1997,Walter Stewart,42,Male,2,Murder,2,2,White,Cook,12,Midwest,Lethal Injection,No,No,No,No
+2010,Derrick Jackson,42,Male,2,Murder,2,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2013,Robert Gleason,42,Male,1,Murder,2,2,"1 White, 1 Black",Wise,33,South,Electrocution,No,Yes,No,No
+2015,Kent Sprouse,42,Male,1,Murder,2,2,"1 White, 1 Latino",Ellis,31,South,Lethal Injection,No,No,No,No
+1986,Ronald Straight,42,Male,1,Murder,1,2,White,Duval,9,South,Electrocution,No,No,No,No
+1991,James Russell,42,Male,2,Murder,1,2,White,Fort Bend,31,South,Lethal Injection,No,No,No,No
+1992,Mark Hopkinson,42,Male,1,Murder,1,2,White,Uinta,35,West,Lethal Injection,No,No,No,No
+1995,Emmitt Foster,42,Male,2,Murder,1,2,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+1996,Antonio James,42,Male,2,Murder,1,2,White,Orleans Parish,15,South,Lethal Injection,No,No,No,No
+1996,Tommie Smith,42,Male,2,Murder,1,2,White,Marion,13,Midwest,Lethal Injection,No,No,No,No
+1997,Henry Hays,42,Male,1,Murder,1,2,Black,Mobile,1,South,Electrocution,No,No,No,No
+1997,Durlyn Eddmonds,42,Male,2,Murder,1,2,Black,Cook,12,Midwest,Lethal Injection,No,No,No,No
+1998,Glennon Sweet,42,Male,1,Murder,1,2,White,Clay,17,Midwest,Lethal Injection,No,No,No,No
+1998,James Meanes,42,Male,2,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+1999,William Davis,42,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1999,John Lamb,42,Male,1,Murder,1,2,White,Hunt,31,South,Lethal Injection,No,No,No,No
+2001,Jerome Mallet,42,Male,2,Murder,1,2,White,Perry,17,Midwest,Lethal Injection,No,No,No,No
+2001,Ronald Frye,42,Male,1,Murder,1,2,White,Catawba,20,South,Lethal Injection,No,No,No,No
+2002,David Woodruff,42,Male,1,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2003,Kenneth Kenley,42,Male,1,Murder,1,2,White,Butler,17,Midwest,Lethal Injection,No,No,No,No
+2003,Ernest Martin,42,Male,2,Murder,1,2,Black,Cuyahoga,24,Midwest,Lethal Injection,No,No,No,No
+2004,Kevin Zimmerman,42,Male,1,Murder,1,2,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+2004,Peter Miniel,42,Male,3,Murder,1,2,White,Harris,31,South,Lethal Injection,No,Yes,No,No
+2005,Douglas Roberts,42,Male,1,Murder,1,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+2005,Luis Ramirez,42,Male,3,Murder,1,2,Latino,Tom Green,31,South,Lethal Injection,No,No,No,No
+2006,Michael Lenz,42,Male,1,Murder,1,2,White,Augusta,33,South,Lethal Injection,No,No,No,No
+2007,Charles Nealy,42,Male,2,Murder,1,2,Asian,Dallas,31,South,Lethal Injection,No,No,No,No
+2007,David Woods,42,Male,1,Murder,1,2,Latino,Delaware,13,Midwest,Lethal Injection,No,No,No,No
+2010,Joseph Burns,42,Male,1,Murder,1,2,White,Lee,18,South,Lethal Injection,No,No,No,No
+2011,Timothy Adams,42,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2011,Gayland Bradford,42,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2015,Johnny Kormondy,42,Male,1,Murder,1,2,White,Escambia,9,South,Lethal Injection,No,No,No,No
+1990,Jesse Tafero,43,Male,1,Murder,2,2,White,Bradford,9,South,Electrocution,No,No,No,No
+1992,Donald Harding,43,Male,1,Murder,2,2,White,Pima,3,West,Gas Chamber,No,No,No,No
+2003,Kevin Hough,43,Male,1,Murder,2,2,White,Allen,13,Midwest,Lethal Injection,No,No,No,No
+1985,Henry Porter,43,Male,3,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1994,Darryl Richley,43,Male,1,Murder,1,2,White,Benton,2,South,Lethal Injection,No,No,No,No
+1994,Gregory Resnover,43,Male,2,Murder,1,2,White,Marion,13,Midwest,Electrocution,No,No,No,No
+1995,Varnell Weeks,43,Male,2,Murder,1,2,Black,Macon County,1,South,Electrocution,No,No,No,No
+1998,Arthur Ross,43,Male,1,Murder,1,2,White,Pima,3,West,Lethal Injection,No,Yes,No,No
+1998,Genaro Ruiz Camacho,43,Male,3,Murder,1,2,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+1998,Larry Gilbert,43,Male,2,Murder,1,2,White,Lexington,28,South,Lethal Injection,No,No,No,No
+1999,Scotty Moore,43,Male,1,Murder,1,2,Latino,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2000,Ronald Boyd,43,Male,2,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2002,John Romano,43,Male,1,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2002,Tracy Housel,43,Male,1,Murder,1,2,White,Gwinnett,10,South,Lethal Injection,No,No,No,No
+2002,Wlliam Burns,43,Male,2,Murder,1,2,White,Bowie,31,South,Lethal Injection,No,No,No,No
+2004,David Harris,43,Male,1,Murder,1,2,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+2005,Lonnie Pursley,43,Male,1,Murder,1,2,White,Polk,31,South,Lethal Injection,No,No,No,No
+2006,Perrie Simpson,43,Male,2,Murder,1,2,White,Rockingham,20,South,Lethal Injection,No,No,No,No
+2006,Farley Matchett,43,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2016,Richard Masterson,43,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2016,Gustavo Garcia,43,Male,3,Murder,1,2,White,Collin,31,South,Lethal Injection,No,No,No,No
+1996,Raymond Stewart,44,Male,2,Murder,3,2,"1 White, 2 Black",Winnebago,12,Midwest,Lethal Injection,No,No,No,No
+2001,Juan Garza*,44,Male,3,Murder,3,2,Latino,,8,South,Lethal Injection,No,No,Yes,No
+2007,Donald Miller,44,Male,1,Murder,2,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2007,Lonnie Johnson,44,Male,2,Murder,2,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1987,Ramon Hernandez,44,Male,3,Murder,1,2,Latino,El Paso,31,South,Lethal Injection,No,Yes,No,No
+1989,Leon King,44,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1989,James Paster,44,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1990,Wilbert Evans,44,Male,2,Murder,1,2,Black,Fairfax,33,South,Electrocution,No,No,No,No
+1991,Warren McCleskey,44,Male,2,Murder,1,2,White,Fulton,10,South,Electrocution,No,No,No,No
+1993,Leonel Herrera,44,Male,3,Murder,1,2,Latino,Cameron,31,South,Lethal Injection,No,No,No,No
+1994,John Thanos,44,Male,1,Murder,1,2,White,Baltimore,16,South,Lethal Injection,No,Yes,No,No
+1995,Robert O'Neal,44,Male,1,Murder,1,2,Black,Butler,17,Midwest,Lethal Injection,No,No,No,No
+1997,Billy Waldrop,44,Male,1,Murder,1,2,White,Talladega,1,South,Electrocution,No,No,No,No
+1998,Lloyd Hampton,44,Male,1,Murder,1,2,White,Madison,12,Midwest,Lethal Injection,No,Yes,No,No
+2000,John Burks,44,Male,2,Murder,1,2,Latino,McLennan,31,South,Lethal Injection,No,No,No,No
+2003,Gary Brown,44,Male,1,Murder,1,2,White,Jefferson,1,South,Lethal Injection,No,No,No,No
+2005,Robert Conklin,44,Male,1,Murder,1,2,White,Fulton,10,South,Lethal Injection,No,No,No,No
+2009,Edward Bell,44,Male,2,Murder,1,2,White,Frederick,33,South,Lethal Injection,No,No,No,Yes
+2011,Lawrence Brewer,44,Male,1,Murder,1,2,Black,Jasper,31,South,Lethal Injection,No,No,No,No
+2013,Elroy Chester,44,Male,2,Murder,1,2,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+2014,Ramiro Hernandez,44,Male,3,Murder,1,2,White,Bandera,31,South,Lethal Injection,No,No,No,Yes
+1999,Norman Newsted,45,Male,1,Murder,1,2,Black,Osage,25,South,Lethal Injection,No,No,No,No
+2000,Anthony Chaney,45,Male,1,Murder,1,2,White,Coconino,3,West,Lethal Injection,No,No,No,No
+2001,Jose High,45,Male,2,Murder,1,2,White,Taliaferro,10,South,Lethal Injection,No,No,No,No
+2004,William Zuern,45,Male,1,Murder,1,2,White,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2007,Joseph Nichols,45,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2008,Michael Rodriguez,45,Male,3,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,Yes,No,No
+2009,John Fautenberry,45,Male,1,Murder,1,2,White,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2015,Gregory Russeau,45,Male,2,Murder,1,2,White,Smith,31,South,Lethal Injection,No,No,No,No
+2016,Travis Hittson,45,Male,1,Murder,1,2,White,Houston,10,South,Lethal Injection,No,No,No,No
+2016,Ronald Smith,45,Male,1,Murder,1,2,White,Madison,1,South,Lethal Injection,No,No,No,No
+2001,Mose Young,46,Male,2,Murder,3,2,White,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+1979,Jesse Bishop,46,Male,1,Murder,1,2,White,Clark,23,West,Gas Chamber,No,Yes,No,No
+1984,Ernest Dobbert,46,Male,1,Murder,1,2,White,Duval,9,South,Electrocution,No,No,No,No
+1990,John Swindler,46,Male,1,Murder,1,2,White,Sebastian,2,South,Electrocution,No,No,No,No
+1991,Bobby Francis,46,Male,2,Murder,1,2,Black,Monroe,9,South,Electrocution,No,No,No,No
+1994,Paul Rougeau,46,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1999,Roy Roberts,46,Male,1,Murder,1,2,White,Marion,17,Midwest,Lethal Injection,No,No,No,No
+2000,Gary Walker,46,Male,1,Murder,1,2,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2001,Miguel Richardson,46,Male,2,Murder,1,2,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2002,Aileen Wournos,46,Female,1,Murder,1,2,White,Volusia,9,South,Lethal Injection,No,Yes,No,No
+2002,Anthony Johnson,46,Male,1,Murder,1,2,White,Madison,1,South,Lethal Injection,No,No,No,No
+2008,Elkie Taylor,46,Male,2,Murder,1,2,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2009,Ricardo Ortiz,46,Male,3,Murder,1,2,Latino,El Paso,31,South,Lethal Injection,No,No,No,No
+2014,Edgar Tamayo,46,Male,3,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,Yes
+2014,Juan Chavez,46,Male,3,Murder,1,2,White,Miami-Dade,9,South,Lethal Injection,No,No,No,Yes
+1992,Edward Kennedy,47,Male,2,Murder,2,2,White,Duval,9,South,Electrocution,No,No,No,No
+1994,George Lott,47,Male,1,Murder,2,2,White,Potter,31,South,Lethal Injection,No,Yes,No,No
+1997,Earl Van Denton,47,Male,1,Murder,2,2,White,Nevada,2,South,Lethal Injection,No,No,No,No
+2011,Eric King,47,Male,2,Murder,2,2,White,Maricopa,3,West,Lethal Injection,No,No,No,No
+2012,Donald Palmer,47,Male,1,Murder,2,2,White,Belmont,24,Midwest,Lethal Injection,No,No,No,No
+1984,James Adams,47,Male,2,Murder,1,2,White,St. Lucie,9,South,Electrocution,No,No,No,No
+1986,Arthur Jones,47,Male,2,Murder,1,2,White,Mobile,1,South,Electrocution,No,No,No,No
+1993,Frank Guinan,47,Male,1,Murder,1,2,White,Franklin,17,Midwest,Lethal Injection,No,No,No,No
+1995,Willie Clisby,47,Male,2,Murder,1,2,Black,Jefferson,1,South,Electrocution,No,No,No,No
+1995,George del Vecchio,47,Male,1,Murder,1,2,White,Cook,12,Midwest,Lethal Injection,No,No,No,No
+1995,Jerry White,47,Male,2,Murder,1,2,White,Orange,9,South,Electrocution,No,No,No,No
+1998,Robert Smith,47,Male,1,Murder,1,2,White,Sullivan,13,Midwest,Lethal Injection,No,Yes,No,No
+1998,Leo Jones,47,Male,2,Murder,1,2,White,St. Johns,9,South,Electrocution,No,No,No,No
+2000,Billy Hughes,47,Male,1,Murder,1,2,White,Matagorda,31,South,Lethal Injection,No,No,No,No
+2000,Richard Foster,47,Male,1,Murder,1,2,White,Parker,31,South,Lethal Injection,No,No,No,No
+2001,Mack Hill,47,Male,1,Murder,1,2,White,Lubbock,31,South,Lethal Injection,No,No,No,No
+2002,Walter Mickens,47,Male,2,Murder,1,2,White,Newport News City,33,South,Lethal Injection,No,No,No,No
+2002,Craig Ogan,47,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2007,Luther Williams,47,Male,2,Murder,1,2,White,Tuscaloosa,1,South,Lethal Injection,No,No,No,No
+2008,Terry Short,47,Male,1,Murder,1,2,Asian,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2012,Robert Towery,47,Male,1,Murder,1,2,White,Maricopa,3,West,Lethal Injection,No,No,No,No
+2012,Jesse Hernandez,47,Male,3,Murder,1,2,Latino,Dallas,31,South,Lethal Injection,No,No,No,No
+2015,Kelly Gissendaner,47,Female,1,Murder,1,2,White,Gwinnett,10,South,Lethal Injection,No,No,No,No
+2015,Brian Keith Terrell,47,Male,2,Murder,1,2,Black,Newton,10,South,Lethal Injection,No,No,No,No
+1993,Robert Henderson,48,Male,1,Murder,3,2,White,Hernando,9,South,Electrocution,No,No,No,No
+2007,Robert Perez,48,Male,3,Murder,2,2,Latino,Dallas,31,South,Lethal Injection,No,No,No,No
+1985,Doyle Skillern,48,Male,1,Murder,1,2,White,Live Oak,31,South,Lethal Injection,No,No,No,No
+1994,Herman Clark,48,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1996,Doyle Williams,48,Male,1,Murder,1,2,White,Clay,17,Midwest,Lethal Injection,No,No,No,No
+1997,Samuel McDonald,48,Male,2,Murder,1,2,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+2000,James Chambers,48,Male,1,Murder,1,2,White,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+2001,Eddie Trice,48,Male,2,Murder,1,2,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,Jay Scott,48,Male,2,Murder,1,2,Black,Cuyahoga,24,Midwest,Lethal Injection,No,No,No,No
+2002,Randall Hafdahl,48,Male,1,Murder,1,2,White,Randall,31,South,Lethal Injection,No,No,No,No
+2002,Calvin King,48,Male,2,Murder,1,2,Black,Jefferson,31,South,Lethal Injection,No,No,No,No
+2006,Clarence Hill,48,Male,2,Murder,1,2,White,Escambia,9,South,Lethal Injection,No,No,No,No
+2009,Donald Gilson,48,Male,1,Murder,1,2,White,Cleveland,25,South,Lethal Injection,No,No,No,No
+2009,John Muhammad,48,Male,2,Murder,1,2,White,Prince William,33,South,Lethal Injection,No,No,No,No
+2010,Michael Beuke,48,Male,1,Murder,1,2,White,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2013,Frederick Treesh,48,Male,1,Murder,1,2,Black,Lake,24,Midwest,Lethal Injection,No,No,No,No
+2013,Johnny Black,48,Male,1,Murder,1,2,White,Stephens,25,South,Lethal Injection,No,No,No,No
+2014,Paul Howell,48,Male,2,Murder,1,2,White,Jefferson,9,South,Lethal Injection,No,No,No,No
+1996,William Bonin,49,Male,1,Murder,4,2,White,Los Angeles,4,West,Lethal Injection,No,No,No,No
+1997,Paul Ruiz,49,Male,3,Murder,2,2,White,Logan,2,South,Lethal Injection,No,No,No,No
+2003,Paul Hill,49,Male,1,Murder,2,2,White,Escambia,9,South,Lethal Injection,No,Yes,No,No
+2009,Frank Moore,49,Male,2,Murder,2,2,Black,Bexar,31,South,Lethal Injection,No,No,No,No
+1990,Raymond Clark,49,Male,1,Murder,1,2,White,Pinellas,9,South,Electrocution,No,No,No,No
+1993,Larry Johnson,49,Male,1,Murder,1,2,White,Madison,9,South,Electrocution,No,No,No,No
+1995,Willie Turner,49,Male,2,Murder,1,2,White,Southampton,33,South,Lethal Injection,No,No,No,No
+1999,David Leisure,49,Male,1,Murder,1,2,White,Jefferson,17,Midwest,Lethal Injection,No,No,No,No
+2000,Bennie Demps,49,Male,2,Murder,1,2,Black,Bradford,9,South,Lethal Injection,No,No,No,No
+2002,Ernest Basden,49,Male,1,Murder,1,2,White,Duplin,20,South,Lethal Injection,No,No,No,No
+2004,David Brown,49,Male,1,Murder,1,2,White,Grady,25,South,Lethal Injection,No,No,No,No
+2004,John Blackwelder,49,Male,1,Murder,1,2,White,Columbia,9,South,Lethal Injection,No,Yes,No,No
+2007,Jimmy Bland,49,Male,1,Murder,1,2,White,Tillman,25,South,Lethal Injection,No,No,No,No
+2009,Jimmy Dill,49,Male,2,Murder,1,2,Black,Jefferson,1,South,Lethal Injection,No,No,No,No
+2009,Dennis Skillicorn,49,Male,1,Murder,1,2,White,Lafayette,17,Midwest,Lethal Injection,No,No,No,No
+2010,Ronnie Gardner,49,Male,1,Murder,1,2,White,Salt Lake,32,West,Firing Squad,No,No,No,No
+2011,Clarence Carter,49,Male,2,Murder,1,2,Black,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2012,Gary Welch,49,Male,1,Murder,1,2,White,Ottawa,25,South,Lethal Injection,No,No,No,No
+2012,Mark Wiles,49,Male,1,Murder,1,2,White,Portage,24,Midwest,Lethal Injection,No,No,No,No
+2012,Gary Simmons,49,Male,1,Murder,1,2,White,Jackson,18,South,Lethal Injection,No,No,No,No
+2013,Jamie McCoskey,49,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2014,Robert Holsey,49,Male,2,Murder,1,2,White,Baldwin,10,South,Lethal Injection,No,No,No,No
+2000,Patrick Poland,50,Male,1,Murder,2,2,White,Yavapai,3,West,Lethal Injection,No,No,No,No
+2005,Robert Rowell,50,Male,1,Murder,2,2,"1 White, 1 Latino",Harris,31,South,Lethal Injection,No,No,No,No
+1986,Rudy Esquivel,50,Male,3,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Roy Smith,50,Male,1,Murder,1,2,White,Pittsylvania,33,South,Lethal Injection,No,No,No,No
+2000,Daniel Hittle,50,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2000,Edward Castro,50,Male,3,Murder,1,2,White,Marion,9,South,Lethal Injection,No,Yes,No,No
+2001,James Knox,50,Male,1,Murder,1,2,Latino,Galveston,31,South,Lethal Injection,No,No,No,No
+2007,Robert Comer,50,Male,1,Murder,1,2,White,Maricopa,3,West,Lethal Injection,No,Yes,No,No
+2010,Jeffrey Landrigan,50,Male,4,Murder,1,2,White,Maricopa,3,West,Lethal Injection,No,No,No,No
+2012,Eric Robert,50,Male,1,Murder,1,2,White,Minnehaha,29,Midwest,Lethal Injection,No,Yes,No,No
+2013,Rickey Lewis,50,Male,2,Murder,1,2,White,Smith,31,South,Lethal Injection,No,No,No,No
+2016,William Sallie,50,Male,1,Murder,1,2,White,Bacon,10,South,Lethal Injection,No,No,No,No
+2007,Roy Pippin,51,Male,1,Murder,2,2,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+2012,Daniel Cook,51,Male,1,Murder,2,2,"1 White, 1 Latino",Mohave,3,West,Lethal Injection,No,No,No,No
+1989,William Thompson,51,Male,1,Murder,1,2,White,Washoe,23,West,Lethal Injection,No,Yes,No,No
+1994,Harold Barnard,51,Male,1,Murder,1,2,Asian,Galveston,31,South,Lethal Injection,No,No,No,No
+1996,Robert South,51,Male,1,Murder,1,2,White,Lexington,28,South,Lethal Injection,No,Yes,No,No
+2000,Charles Foster,51,Male,2,Murder,1,2,Black,Muskogee,25,South,Lethal Injection,No,No,No,No
+2000,Thomas Provenzano,51,Male,1,Murder,1,2,White,Orange,9,South,Lethal Injection,No,No,No,No
+2002,Earl Frederick,51,Male,1,Murder,1,2,White,Oklahoma,25,South,Lethal Injection,No,Yes,No,No
+2004,Jerry McWee,51,Male,1,Murder,1,2,White,Aiken,28,South,Lethal Injection,No,No,No,No
+2010,Kenneth Mosley,51,Male,2,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1994,John Gacy,52,Male,1,Murder,12,2,White,Cook,12,Midwest,Lethal Injection,No,No,No,No
+1999,Alan Willett,52,Male,1,Murder,2,2,White,Johnson,2,South,Lethal Injection,No,Yes,No,No
+1984,Velma Barfield,52,Female,1,Murder,1,2,White,Robeson,20,South,Lethal Injection,No,No,No,No
+1999,Martin Vega,52,Male,3,Murder,1,2,White,Caldwell,31,South,Lethal Injection,No,No,No,No
+2000,Robert Tarver,52,Male,2,Murder,1,2,White,Russell,1,South,Electrocution,No,No,No,No
+2002,Rodolfo Hernandez,52,Male,3,Murder,1,2,Latino,Comal,31,South,Lethal Injection,No,No,No,No
+2009,William Mize,52,Male,1,Murder,1,2,White,Oconee,10,South,Lethal Injection,No,No,No,No
+2009,Stephen Moody,52,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2011,Thomas West,52,Male,1,Murder,1,2,White,Pima,3,West,Lethal Injection,No,No,No,No
+2015,Donald Newbury,52,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2015,Andre Cole,52,Male,2,Murder,1,2,Black,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2009,Cecil Johnson,53,Male,2,Murder,3,2,Black,Davidson,30,South,Lethal Injection,No,No,No,No
+1994,Raymond Kinnamon,53,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1998,J.D. Gleaton,53,Male,2,Murder,1,2,White,Lexington,28,South,Lethal Injection,No,No,No,No
+2001,Alvie Hale,53,Male,1,Murder,1,2,White,Pottawatomie,25,South,Lethal Injection,No,No,No,No
+2003,Allen Janecka,53,Male,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2004,Ricky Morrow,53,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2007,Philip Workman,53,Male,1,Murder,1,2,White,Shelby,30,South,Lethal Injection,No,No,No,No
+2008,Gregory Bryant-Bey,53,Male,2,Murder,1,2,White,Lucas,24,Midwest,Lethal Injection,No,No,No,No
+1984,James Hutchins,54,Male,1,Murder,2,2,White,McDowell,20,South,Lethal Injection,No,No,No,No
+1988,Willie Darden,54,Male,2,Murder,1,2,White,Polk,9,South,Electrocution,No,No,No,No
+1990,Jerome Butler,54,Male,2,Murder,1,2,Black,Harris,31,South,Lethal Injection,No,Yes,No,No
+1991,Jerry Bird,54,Male,1,Murder,1,2,White,Cameron,31,South,Lethal Injection,No,No,No,No
+1991,G.W. Green,54,Male,1,Murder,1,2,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+1995,Dennis Stockton,54,Male,1,Murder,1,2,White,Patrick,33,South,Lethal Injection,No,No,No,No
+1997,Donald Reese,54,Male,1,Murder,1,2,White,Jefferson,17,Midwest,Lethal Injection,No,No,No,No
+1998,Judy Buenoano,54,Female,1,Murder,1,2,White,Orange,9,South,Electrocution,No,No,No,No
+1999,Sammie Felder,54,Male,2,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2002,Lynda Block,54,Female,1,Murder,1,2,White,Lee,1,South,Electrocution,No,Yes,No,No
+2012,Marvin Wilson,54,Male,2,Murder,1,2,Black,Jefferson,31,South,Lethal Injection,No,No,No,No
+2015,Warren Hill,54,Male,2,Murder,1,2,White,Lee,10,South,Lethal Injection,No,No,No,No
+2013,Douglas Feldman,55,Male,1,Murder,2,2,"1 White, 1 Latino",Dallas,31,South,Lethal Injection,No,No,No,No
+2001,Stephen Johns,55,Male,1,Murder,1,2,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2006,Angel Diaz,55,Male,3,Murder,1,2,White,Miami-Dade,9,South,Lethal Injection,No,No,No,Yes
+1996,Douglas Wright,56,Male,1,Murder,3,2,White,Wasco,26,West,Lethal Injection,No,Yes,No,No
+2003,Bruce Jacobs,56,Male,1,Murder,1,2,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2014,Herbert Smulls,56,Male,2,Murder,1,2,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2014,Leon Taylor,56,Male,2,Murder,1,2,White,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+1999,David Fisher,57,Male,1,Murder,1,2,White,Bedford,33,South,Lethal Injection,No,No,No,No
+2001,John Wheat,57,Male,1,Murder,1,2,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2003,Larry Moon,57,Male,1,Murder,1,2,White,Catoosa,10,South,Lethal Injection,No,No,No,No
+2006,Joseph Clark,57,Male,2,Murder,1,2,White,Lucas,24,Midwest,Lethal Injection,No,No,No,No
+2012,Michael Selsor,57,Male,1,Murder,1,2,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2003,Henry Hunt,58,Male,4,Murder,2,2,Native American,Robeson,20,South,Lethal Injection,No,No,No,No
+1991,Donald Gaskins,58,Male,1,Murder,1,2,Black,Williamsburg,28,South,Electrocution,No,No,No,No
+2000,Terry Sims,58,Male,1,Murder,1,2,White,Seminole,9,South,Lethal Injection,No,No,No,No
+2004,Billy Vickers,58,Male,1,Murder,1,2,White,Lamar,31,South,Lethal Injection,No,No,No,No
+2005,Jerry Henderson,58,Male,1,Murder,1,2,White,Talladega,1,South,Lethal Injection,No,No,No,No
+2010,John Duty,58,Male,1,Murder,1,2,White,Pittsburg,25,South,Lethal Injection,No,No,No,No
+2013,William Van Poyck,58,Male,1,Murder,1,2,White,Palm Beach,9,South,Lethal Injection,No,No,No,No
+2011,Frank Spisak,59,Male,1,Murder,3,2,"1 White, 2 Black",Cuyahoga,24,Midwest,Lethal Injection,No,No,No,No
+1991,Ignacio Cuevas,59,Male,3,Murder,2,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+1999,Michael Poland,59,Male,1,Murder,2,2,White,Yavapai,3,West,Lethal Injection,No,No,No,No
+2000,George Wallace,59,Male,1,Murder,2,2,White,Le Flore,25,South,Lethal Injection,No,No,No,No
+2010,Gary Johnson,59,Male,1,Murder,2,2,White,Walker,31,South,Lethal Injection,No,No,No,No
+1995,Thomas Ward,59,Male,2,Murder,1,2,Black,Orleans Parish,15,South,Lethal Injection,No,No,No,No
+2001,Robert Massie,59,Male,1,Murder,1,2,White,San Francisco,4,West,Lethal Injection,No,Yes,No,No
+2010,David Powell,59,Male,1,Murder,1,2,Latino,Travis,31,South,Lethal Injection,No,No,No,No
+2014,Suzanne Basso,59,Female,1,Murder,1,2,White,Harris,31,South,Lethal Injection,No,No,No,No
+2000,Claude Jones,60,Male,1,Murder,1,2,White,San Jacinto,31,South,Lethal Injection,No,No,No,No
+2016,John Conner,60,Male,1,Murder,1,2,White,Telfair,10,South,Lethal Injection,No,No,No,No
+2013,Harry Mitts,61,Male,1,Murder,2,2,"1 White, 1 Black",Cuyahoga,24,Midwest,Lethal Injection,No,No,No,No
+1999,Robert White,61,Male,1,Murder,1,2,White,Collin,31,South,Lethal Injection,No,No,No,No
+2001,D.L. Jones,61,Male,1,Murder,1,2,White,Comanche,25,South,Lethal Injection,No,No,No,No
+2011,Manuel Valle,61,Male,3,Murder,1,2,Latino,Miami-Dade,9,South,Lethal Injection,No,No,No,Yes
+1998,Zane Hill,62,Male,1,Murder,1,2,White,Buncombe,20,South,Lethal Injection,No,No,No,No
+2000,Betty Beets,62,Female,1,Murder,1,2,White,Henderson,31,South,Lethal Injection,No,No,No,No
+2002,Ronald Spivey,62,Male,1,Murder,1,2,White,Muscogee,10,South,Lethal Injection,No,No,No,No
+2005,George Sibley,62,Male,1,Murder,1,2,White,Lee,1,South,Lethal Injection,No,No,No,No
+2014,Askari Muhammad,62,Male,2,Murder,1,2,White,Bradford,9,South,Lethal Injection,No,No,No,No
+2010,Phillip Hallford,63,Male,1,Murder,1,2,White,Dale,1,South,Lethal Injection,No,No,No,No
+2012,Thomas Kemp,63,Male,1,Murder,1,2,Latino,Pima,3,West,Lethal Injection,No,No,No,No
+2013,Joseph Franklin,63,Male,1,Murder,1,2,White,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+2016,Gregory Lawler,63,Male,1,Murder,1,2,White,Fulton,10,South,Lethal Injection,No,No,No,No
+1995,Richard Snell,64,Male,1,Murder,1,2,White,Miller,2,South,Lethal Injection,No,No,No,No
+2003,Hilton Crawford,64,Male,1,Murder,1,2,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2011,Reginald Brooks,66,Male,2,Murder,3,2,Black,Cuyahoga,24,Midwest,Lethal Injection,No,No,No,No
+1984,Anthony Antone,66,Male,1,Murder,1,2,White,Hillsborough,9,South,Electrocution,No,No,No,No
+2015,Andrew Brannan,66,Male,1,Murder,1,2,White,Laurens,10,South,Lethal Injection,No,No,No,No
+2015,Lester Bower,67,Male,1,Murder,4,2,White,Grayson,31,South,Lethal Injection,No,No,No,No
+2013,Edward Schad,71,Male,1,Murder,1,2,White,Yavapai,3,West,Lethal Injection,No,No,No,No
+2016,Brandon Jones,72,Male,2,Murder,1,2,White,Cobb,10,South,Lethal Injection,No,No,No,No
+2006,John Boltz,74,Male,1,Murder,1,2,White,Pottawatomie,25,South,Lethal Injection,No,No,No,No
+2015,Cecil Clayton,74,Male,1,Murder,1,2,White,Barry,17,Midwest,Lethal Injection,No,No,No,No
+2000,Steven Roach,23,Male,1,Murder,1,4,White,Greene,33,South,Lethal Injection,Yes,No,No,No
+1986,Jay Pinkerton,24,Male,1,Murder,2,4,White,Potter,31,South,Lethal Injection,Yes,No,No,No
+1998,Dwayne Wright,24,Male,2,Murder,1,4,Black,Fairfax City,33,South,Lethal Injection,Yes,No,No,No
+2012,Bobby Hines,24,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1986,Richard Andrade,25,Male,3,Murder,1,4,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+1987,John Brogdon,25,Male,1,Murder,1,4,White,St. Charles Parish,15,South,Electrocution,No,No,No,No
+1999,Eric Payne,26,Male,1,Murder,2,4,"1 White, 1 Black",Richmond,33,South,Lethal Injection,No,Yes,No,No
+1984,Robert Willie,26,Male,1,Murder,1,4,White,Washington Parish,15,South,Electrocution,No,No,No,No
+1990,Thomas Baal,26,Male,1,Murder,1,4,White,Clark,23,West,Lethal Injection,No,Yes,No,No
+1997,Thomas Beavers,26,Male,1,Murder,1,4,Black,Hampton City,33,South,Lethal Injection,No,No,No,No
+1999,Marlon Williams,26,Male,2,Murder,1,4,White,Chesapeake City,33,South,Lethal Injection,No,No,No,No
+2008,Kent Jackson,26,Male,2,Murder,1,4,White,King George,33,South,Lethal Injection,No,No,No,No
+2002,Toronto Patterson,27,Male,2,Murder,3,4,Black,Dallas,31,South,Lethal Injection,Yes,No,No,No
+1986,John Rook,27,Male,1,Murder,1,4,White,Wake,20,South,Lethal Injection,No,No,No,No
+1987,Anthony Williams,27,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1987,Alvin Moore,27,Male,2,Murder,1,4,White,Bossier Parish,15,South,Electrocution,No,No,No,No
+1988,Robert Streetman,27,Male,1,Murder,1,4,White,Hardin,31,South,Lethal Injection,No,No,No,No
+1989,Carlos De Luna,27,Male,3,Murder,1,4,Latino,Mitchell,31,South,Lethal Injection,No,No,No,No
+1990,Richard Boggs,27,Male,1,Murder,1,4,White,Portsmouth City,33,South,Electrocution,No,No,No,No
+1992,Jesus Romero,27,Male,3,Murder,1,4,Latino,Cameron,31,South,Lethal Injection,No,No,No,No
+1993,John Brewer,27,Male,1,Murder,1,4,White,Coconino,3,West,Lethal Injection,No,Yes,No,No
+2000,Glenn McGinnis,27,Male,2,Murder,1,4,White,Montgomery,31,South,Lethal Injection,Yes,No,No,No
+2000,Jeffrey Dillingham,27,Male,1,Murder,1,4,White,Wichita,31,South,Lethal Injection,No,No,No,No
+2000,Christopher Goins,27,Male,2,Murder,1,4,Black,Richmond,33,South,Lethal Injection,No,No,No,No
+2001,Michael Roberts,27,Male,1,Murder,1,4,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2003,Bobby Swisher,27,Male,1,Murder,1,4,White,Augusta,33,South,Lethal Injection,No,No,No,No
+2004,Ynobe Matthews,27,Male,2,Murder,1,4,White,Brazos,31,South,Lethal Injection,No,Yes,No,No
+2006,Robert Salazar,27,Male,3,Murder,1,4,Latino,Lubbock,31,South,Lethal Injection,No,No,No,No
+2006,Brandon Hedrick,27,Male,1,Murder,1,4,Black,Appomattox,33,South,Electrocution,No,No,No,No
+2007,Kenneth Parr,27,Male,2,Murder,1,4,White,Matagorda,31,South,Lethal Injection,No,No,No,No
+2004,Jasen Busby,28,Male,1,Murder,2,4,White,Cherokee,31,South,Lethal Injection,No,No,No,No
+1985,Roosevelt Green,28,Male,2,Murder,1,4,White,Brooks,10,South,Electrocution,No,No,No,No
+1986,Jeffrey Barney,28,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,Yes,No,No
+1988,Edward Byrne,28,Male,1,Murder,1,4,White,Bossier Parish,15,South,Electrocution,No,No,No,No
+1989,Michael Lindsey,28,Male,2,Murder,1,4,White,Mobile,1,South,Electrocution,No,No,No,No
+1989,Horace Dunkins,28,Male,2,Murder,1,4,White,Jefferson,1,South,Electrocution,No,No,No,No
+1992,Johnny Garrett,28,Male,1,Murder,1,4,White,Potter,31,South,Lethal Injection,Yes,No,No,No
+2002,Reginald Reeves,28,Male,2,Murder,1,4,White,Red River,31,South,Lethal Injection,No,No,No,No
+2005,Alexander Martinez,28,Male,3,Murder,1,4,White,Harris,31,South,Lethal Injection,No,Yes,No,No
+2009,Derrick Johnson,28,Male,2,Murder,1,4,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+2010,Michael Perry,28,Male,1,Murder,1,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+1984,James Autry,29,Male,1,Murder,1,4,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+1992,Kavin Lincecum,29,Male,2,Murder,1,4,White,Brazoria,31,South,Lethal Injection,No,No,No,No
+1993,Frederick Lashley,29,Male,2,Murder,1,4,Black,St. Louis City,17,Midwest,Lethal Injection,Yes,No,No,No
+1994,Jessie Gutierrez,29,Male,3,Murder,1,4,White,Brazos,31,South,Lethal Injection,No,No,No,No
+1995,Jeffrey Motley,29,Male,1,Murder,1,4,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+1996,Daren Bolton,29,Male,1,Murder,1,4,White,Pima,3,West,Lethal Injection,No,Yes,No,No
+1997,Michael Satcher,29,Male,2,Murder,1,4,White,Arlington,33,South,Lethal Injection,No,No,No,No
+1999,Andre Graham,29,Male,2,Murder,1,4,White,Chesterfield,33,South,Lethal Injection,No,No,No,No
+2000,William Bryson,29,Male,2,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,Floyd Medlock,29,Male,1,Murder,1,4,White,Canadian,25,South,Lethal Injection,No,Yes,No,No
+2005,David Martinez,29,Male,3,Murder,1,4,White,Travis,31,South,Lethal Injection,No,No,No,No
+2014,Anthony Doyle,29,Male,2,Murder,1,4,Asian,Dallas,31,South,Lethal Injection,No,No,No,No
+2013,Robert Garza,30,Male,3,Murder,4,4,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+2004,Charles Roache,30,Male,1,Murder,2,4,White,Haywood,20,South,Lethal Injection,No,Yes,No,No
+1984,Carl Shriner,30,Male,1,Murder,1,4,White,Alachua,9,South,Electrocution,No,No,No,No
+1986,Michael Evans,30,Male,2,Murder,1,4,Latino,Dallas,31,South,Lethal Injection,No,No,No,No
+1987,Willie Celestine,30,Male,2,Murder,1,4,White,Lafayette Parish,15,South,Electrocution,No,No,No,No
+1995,Karl Hammond,30,Male,2,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+1997,Kirt Wainwright,30,Male,2,Murder,1,4,White,Logan,2,South,Lethal Injection,No,No,No,No
+1997,Aaron Fuller,30,Male,1,Murder,1,4,White,Dawson,31,South,Lethal Injection,No,No,No,No
+2000,Dan Hauser,30,Male,1,Murder,1,4,White,Okaloosa,9,South,Lethal Injection,No,Yes,No,No
+2002,Paul Kreutzer,30,Male,1,Murder,1,4,White,Callaway,17,Midwest,Lethal Injection,No,No,No,No
+2002,Jeffrey Williams,30,Male,2,Murder,1,4,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2002,Ronald Shamburger,30,Male,1,Murder,1,4,White,Brazos,31,South,Lethal Injection,No,No,No,No
+2003,John Baltazar,30,Male,3,Murder,1,4,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+2004,Brian Cherrix,30,Male,1,Murder,1,4,White,Accomack,33,South,Lethal Injection,No,No,No,No
+2005,Robert Shields,30,Male,1,Murder,1,4,White,Galveston,31,South,Lethal Injection,No,No,No,No
+2007,Tony Roach,30,Male,1,Murder,1,4,White,Potter,31,South,Lethal Injection,No,No,No,No
+2009,Danielle Simpson,30,Male,2,Murder,1,4,White,Anderson,31,South,Lethal Injection,No,No,No,No
+2011,Jerry Jackson,30,Male,2,Murder,1,4,White,Williamsburg City,33,South,Lethal Injection,No,No,No,No
+2006,Derrick O'Brien,31,Male,2,Murder,2,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+2007,Christopher Swift,31,Male,1,Murder,2,4,White,Denton,31,South,Lethal Injection,No,Yes,No,No
+1987,William Tucker,31,Male,1,Murder,1,4,White,Muscogee,10,South,Electrocution,No,No,No,No
+1987,Willie Watson,31,Male,2,Murder,1,4,White,St. Charles Parish,15,South,Electrocution,No,No,No,No
+1989,Aubrey Adams,31,Male,1,Murder,1,4,White,Marion,9,South,Electrocution,No,No,No,No
+1990,Gerald Smith,31,Male,1,Murder,1,4,White,Washington,17,Midwest,Lethal Injection,No,Yes,No,No
+1991,Albert Clozza,31,Male,1,Murder,1,4,White,Virginia Beach City,33,South,Electrocution,No,No,No,No
+1995,Esequel Banda,31,Male,3,Murder,1,4,White,Hamilton,31,South,Lethal Injection,No,Yes,No,No
+1999,Domingo Cantu,31,Male,4,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2000,Spencer Goodman,31,Male,1,Murder,1,4,White,Fort Bend,31,South,Lethal Injection,No,No,No,No
+2000,Odell Barnes,31,Male,2,Murder,1,4,Black,Lubbock,31,South,Lethal Injection,No,No,No,No
+2000,Kelly Rogers,31,Male,2,Murder,1,4,White,Payne,25,South,Lethal Injection,No,No,No,No
+2000,Paul Nuncio,31,Male,3,Murder,1,4,White,Hale,31,South,Lethal Injection,No,No,No,No
+2000,Miguel Flores,31,Male,3,Murder,1,4,White,Hutchinson,31,South,Lethal Injection,No,No,No,Yes
+2003,Lewis Gilbert,31,Male,1,Murder,1,4,White,Cleveland,25,South,Lethal Injection,No,No,No,No
+2006,Tommie Hughes,31,Male,2,Murder,1,4,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+2006,James Malicoat,31,Male,1,Murder,1,4,White,Grady,25,South,Lethal Injection,No,No,No,No
+2008,Kevin Green,31,Male,2,Murder,1,4,White,Brunswick,33,South,Lethal Injection,No,No,No,No
+2010,Paul Powell,31,Male,1,Murder,1,4,White,Prince William,33,South,Electrocution,No,No,No,No
+2010,William Berkley,31,Male,1,Murder,1,4,Latino,El Paso,31,South,Lethal Injection,No,No,No,No
+2011,Michael Hall,31,Male,1,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2000,Russel Burkett,32,Male,1,Murder,2,4,White,Virginia Beach City,33,South,Lethal Injection,No,No,No,No
+1985,Morris Mason,32,Male,2,Murder,1,4,White,Northampton,33,South,Electrocution,No,No,No,No
+1987,John Thompson,32,Male,1,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+1991,Roy Harich,32,Male,1,Murder,1,4,White,Volusia,9,South,Electrocution,No,No,No,No
+1993,Walter Blair,32,Male,2,Murder,1,4,White,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+1994,Johnny Watkins,32,Male,2,Murder,1,4,White,Danville City,33,South,Electrocution,No,No,No,No
+1994,Timothy Spencer,32,Male,2,Murder,1,4,White,Richmond,33,South,Electrocution,No,No,No,No
+1995,Thomas Grasso,32,Male,1,Murder,1,4,Black,Tulsa,25,South,Lethal Injection,No,Yes,No,No
+1997,John Barefield,32,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Davis Losada,32,Male,3,Murder,1,4,Latino,Cameron,31,South,Lethal Injection,No,No,No,No
+1997,Andrew Six,32,Male,1,Murder,1,4,White,Schuyler,17,Midwest,Lethal Injection,No,No,No,No
+1997,Earl Matthews,32,Male,2,Murder,1,4,White,Charleston,28,South,Lethal Injection,No,No,No,No
+1998,Angel Breard,32,Male,3,Murder,1,4,White,Arlington,33,South,Lethal Injection,No,No,No,Yes
+1998,Tyrone Gilliam,32,Male,2,Murder,1,4,White,Baltimore,16,South,Lethal Injection,No,No,No,No
+2000,Tony Chambers,32,Male,2,Murder,1,4,Black,Smith,31,South,Lethal Injection,No,No,No,No
+2004,Kenneth Bruce,32,Male,2,Murder,1,4,White,Collin,31,South,Lethal Injection,No,No,No,No
+2004,Frank Chandler,32,Male,1,Murder,1,4,White,Surry,20,South,Lethal Injection,No,No,No,No
+2007,Johnny Conner,32,Male,2,Murder,1,4,Asian,Harris,31,South,Lethal Injection,No,No,No,No
+2002,Daniel Zirkle,33,Male,1,Murder,2,4,White,Page,33,South,Lethal Injection,No,Yes,No,No
+2008,Jose Medellin,33,Male,3,Murder,2,4,White,Harris,31,South,Lethal Injection,No,No,No,Yes
+1988,Earl Clanton,33,Male,2,Murder,1,4,Black,Petersburg City,33,South,Electrocution,No,No,No,No
+1988,Jeffrey Daugherty,33,Male,1,Murder,1,4,White,Brevard,9,South,Electrocution,No,No,No,No
+1992,Roger Coleman,33,Male,1,Murder,1,4,White,Buchanan,33,South,Electrocution,No,No,No,No
+1992,Timothy Bunch,33,Male,1,Murder,1,4,Asian,Prince William,33,South,Electrocution,No,No,No,No
+1993,Michael Durocher,33,Male,1,Murder,1,4,White,Clay,9,South,Electrocution,No,Yes,No,No
+1993,Kenneth DeShields,33,Male,2,Murder,1,4,White,Sussex,7,South,Lethal Injection,No,No,No,No
+1993,Antonio Bonham,33,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1995,Robert Sidebottom,33,Male,1,Murder,1,4,White,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+1996,Frank Middleton,33,Male,2,Murder,1,4,Black,Charleston,28,South,Lethal Injection,No,No,No,No
+1996,Larry Stout,33,Male,2,Murder,1,4,White,Staunton City,33,South,Lethal Injection,No,No,No,No
+1997,Terry Washington,33,Male,2,Murder,1,4,White,Walker,31,South,Lethal Injection,No,No,No,No
+1998,Tony Mackall,33,Male,2,Murder,1,4,White,Prince William,33,South,Lethal Injection,No,No,No,No
+1999,Thomas Strickler,33,Male,1,Murder,1,4,Black,Augusta,33,South,Lethal Injection,No,No,No,No
+2000,James Clayton,33,Male,2,Murder,1,4,White,Taylor,31,South,Lethal Injection,No,No,No,No
+2000,Oliver Cruz,33,Male,3,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2000,Derek Barnabei,33,Male,1,Murder,1,4,White,Norfolk City,33,South,Lethal Injection,No,No,No,No
+2000,Garry Miller,33,Male,1,Murder,1,4,White,Jones,31,South,Lethal Injection,No,No,No,No
+2003,Richard Williams,33,Male,2,Murder,1,4,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2003,Jackie Willingham,33,Male,1,Murder,1,4,White,Comanche,25,South,Lethal Injection,No,No,No,No
+2007,Gilberto Reyes,33,Male,3,Murder,1,4,Latino,Bailey,31,South,Lethal Injection,No,No,No,No
+2009,Jason Getsy,33,Male,1,Murder,1,4,White,Trumbull,24,Midwest,Lethal Injection,No,No,No,No
+2012,Mario Swain,33,Male,2,Murder,1,4,White,Gregg,31,South,Lethal Injection,No,No,No,No
+1992,Steven Pennell,34,Male,1,Murder,2,4,White,New Castle,7,South,Lethal Injection,No,Yes,No,No
+2008,Richard Henyard,34,Male,2,Murder,2,4,Black,Lake,9,South,Lethal Injection,No,No,No,No
+1983,Jimmy  Gray,34,Male,1,Murder,1,4,White,Jackson,18,South,Gas Chamber,No,No,No,No
+1985,Charles Milton,34,Male,2,Murder,1,4,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+1986,Jerome Bowden,34,Male,2,Murder,1,4,White,Muscogee,10,South,Electrocution,No,No,No,No
+1988,James Messer,34,Male,1,Murder,1,4,White,Polk,10,South,Electrocution,No,No,No,No
+1992,William White,34,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1992,Edward Fitzgerald,34,Male,1,Murder,1,4,White,Chesterfield,33,South,Electrocution,No,No,No,No
+1995,Ronald Allridge,34,Male,2,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1996,Thomas Battle,34,Male,2,Murder,1,4,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+1997,Kenneth Harris,34,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1998,Frank McFarland,34,Male,1,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1998,Steven Thompson,34,Male,1,Murder,1,4,White,Madison,1,South,Electrocution,No,No,No,No
+1998,Robert Carter,34,Male,2,Murder,1,4,Latino,Harris,31,South,Lethal Injection,Yes,No,No,No
+1998,Kenneth Wilson,34,Male,2,Murder,1,4,Black,Newport News City,33,South,Lethal Injection,No,No,No,No
+2000,Michael Sexton,34,Male,2,Murder,1,4,White,Wake,20,South,Lethal Injection,No,No,No,No
+2006,Timothy Titsworth,34,Male,1,Murder,1,4,White,Randall,31,South,Lethal Injection,No,No,No,No
+2009,Willie Pondexter,34,Male,2,Murder,1,4,White,Red River,31,South,Lethal Injection,No,No,No,No
+2000,Pernell Ford,35,Male,2,Murder,2,4,White,Calhoun,1,South,Electrocution,No,Yes,No,No
+2010,Peter Cantu,35,Male,3,Murder,2,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1987,Joseph Mulligan,35,Male,2,Murder,1,4,Black,Muscogee,10,South,Electrocution,No,No,No,No
+1987,Timothy McCorquodale,35,Male,1,Murder,1,4,White,Fulton,10,South,Electrocution,No,No,No,No
+1990,Ronald Woomer,35,Male,1,Murder,1,4,White,Richland,28,South,Electrocution,No,No,No,No
+1990,Wallace Thomas,35,Male,2,Murder,1,4,White,Jefferson,1,South,Electrocution,No,No,No,No
+1991,Andrew Jones,35,Male,2,Murder,1,4,Black,East Baton Rouge Parish,15,South,Electrocution,No,No,No,No
+1997,Robert West,35,Male,4,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Carlton Pope,35,Male,2,Murder,1,4,White,Portsmouth City,33,South,Lethal Injection,No,No,No,No
+1997,Charlie Livingston,35,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1999,Andrew Kokoraleis,35,Male,1,Murder,1,4,White,DuPage,12,Midwest,Lethal Injection,No,No,No,No
+1999,Charles Tuttle,35,Male,1,Murder,1,4,White,Smith,31,South,Lethal Injection,No,Yes,No,No
+1999,Tyrone Fuller,35,Male,2,Murder,1,4,White,Grayson,31,South,Lethal Injection,No,No,No,No
+2001,Loyd Lafevers,35,Male,1,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2002,James Patterson,35,Male,1,Murder,1,4,White,Prince George,33,South,Lethal Injection,No,Yes,No,No
+2002,Lesile Martin,35,Male,1,Murder,1,4,White,Calcasieu Parish,15,South,Lethal Injection,No,No,No,No
+2002,Daniel Basile,35,Male,1,Murder,1,4,White,St. Charles,17,Midwest,Lethal Injection,No,No,No,No
+2002,Desmond Carter,35,Male,2,Murder,1,4,White,Rockingham,20,South,Lethal Injection,No,No,No,No
+2009,Dale Scheanette,35,Male,2,Murder,1,4,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2009,Michael Rosales,35,Male,3,Murder,1,4,Black,Lubbock,31,South,Lethal Injection,No,No,No,No
+2012,Larry Puckett,35,Male,1,Murder,1,4,White,Forrest,18,South,Lethal Injection,No,No,No,No
+1993,Syvasky Poyner,36,Male,2,Murder,5,4,"4 White, 1 Black",York,33,South,Electrocution,No,No,No,No
+2004,Cameron Willingham,36,Male,1,Murder,3,4,White,Navarro,31,South,Lethal Injection,No,No,No,No
+2015,Raphael Holiday,36,Male,2,Murder,3,4,Black,Madison,31,South,Lethal Injection,No,No,No,No
+2004,Bobby Hopkins,36,Male,2,Murder,2,4,White,Johnson,31,South,Lethal Injection,No,No,No,No
+1986,Randy Woolls,36,Male,1,Murder,1,4,White,Tom Green,31,South,Lethal Injection,No,No,No,No
+1987,Sterling Rault,36,Male,1,Murder,1,4,White,Orleans Parish,15,South,Electrocution,No,No,No,No
+1991,Michael McDougall,36,Male,1,Murder,1,4,White,Mecklenburg,20,South,Lethal Injection,No,No,No,No
+1992,Cornelius Singleton,36,Male,2,Murder,1,4,White,Mobile,1,South,Electrocution,No,No,No,No
+1993,Andrew Chabrol,36,Male,1,Murder,1,4,White,Virginia Beach City,33,South,Electrocution,No,Yes,No,No
+1995,Mario Marquez,36,Male,3,Murder,1,4,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+1996,John Taylor,36,Male,1,Murder,1,4,White,Weber,32,West,Firing Squad,No,Yes,No,No
+2000,Timothy Gribble,36,Male,1,Murder,1,4,White,Galveston,31,South,Lethal Injection,No,No,No,No
+2000,Donald Miller,36,Male,1,Murder,1,4,White,Pima,3,West,Lethal Injection,No,No,No,No
+2005,Brian Steckel,36,Male,1,Murder,1,4,White,New Castle,7,South,Lethal Injection,No,No,No,No
+2007,Lionell Rodriguez,36,Male,3,Murder,1,4,Asian,Harris,31,South,Lethal Injection,No,No,No,No
+2008,George Whitaker,36,Male,2,Murder,1,4,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1998,Jonathan Nobles,37,Male,1,Murder,2,4,White,Travis,31,South,Lethal Injection,No,No,No,No
+1985,Stephen Morin,37,Male,1,Murder,1,4,White,Jefferson,31,South,Lethal Injection,No,Yes,No,No
+1986,Daniel Thomas,37,Male,2,Murder,1,4,White,Polk,9,South,Electrocution,No,No,No,No
+1986,Chester Wicker,37,Male,1,Murder,1,4,White,Galveston,31,South,Lethal Injection,No,No,No,No
+1988,Donald Franklin,37,Male,2,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+1993,John Sawyers,37,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1995,Kermit Smith,37,Male,1,Murder,1,4,Black,Halifax,20,South,Lethal Injection,No,No,No,No
+1999,John Castro,37,Male,4,Murder,1,4,White,Kay,25,South,Lethal Injection,No,No,No,No
+1999,Victor Kennedy,37,Male,2,Murder,1,4,White,Shelby,1,South,Electrocution,No,No,No,No
+1999,Joseph Trevino,37,Male,3,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2000,David Duren,37,Male,1,Murder,1,4,White,Jefferson,1,South,Electrocution,No,No,No,No
+2000,William Kitchens,37,Male,1,Murder,1,4,White,Taylor,31,South,Lethal Injection,No,No,No,No
+2001,Jack Clark,37,Male,1,Murder,1,4,Latino,Lubbock,31,South,Lethal Injection,No,No,No,No
+2002,Anthony Green,37,Male,2,Murder,1,4,White,Charleston,28,South,Lethal Injection,No,No,No,No
+2003,Robert Lookingbill,37,Male,1,Murder,1,4,White,Hidalgo,31,South,Lethal Injection,No,No,No,No
+2005,Stanley Hall,37,Male,2,Murder,1,4,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2006,Samuel Flippen,37,Male,1,Murder,1,4,White,Forsyth,20,South,Lethal Injection,No,No,No,No
+2006,Larry Hutcherson,37,Male,1,Murder,1,4,White,Mobile,1,South,Lethal Injection,No,No,No,No
+2008,Karl Chamberlain,37,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2010,Rogelio Cannady,37,Male,3,Murder,1,4,Latino,Bee County,31,South,Lethal Injection,No,No,No,No
+2011,Derrick Mason,37,Male,2,Murder,1,4,White,Madison,1,South,Lethal Injection,No,No,No,No
+1995,Mickey Davidson,38,Male,1,Murder,3,4,White,Smyth,33,South,Lethal Injection,No,Yes,No,No
+1990,Anthony Bertolotti,38,Male,2,Murder,1,4,White,Osceola,9,South,Electrocution,No,No,No,No
+1990,Buddy Justus,38,Male,1,Murder,1,4,White,Montgomery,33,South,Electrocution,No,No,No,No
+1992,Edward Ellis,38,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1993,Darryl Stewart,38,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1994,Roy Allen Stewart,38,Male,1,Murder,1,4,White,Miami-Dade,9,South,Electrocution,No,No,No,No
+1996,Edward Horsley,38,Male,2,Murder,1,4,White,Monroe,1,South,Electrocution,No,No,No,No
+1996,Benjamin Brewer,38,Male,1,Murder,1,4,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+1996,John Bush,38,Male,2,Murder,1,4,White,Martin,9,South,Electrocution,No,No,No,No
+1997,Clifton Belyeu,38,Male,1,Murder,1,4,White,McLennan,31,South,Lethal Injection,No,No,No,No
+1997,Johnny Cockrum,38,Male,1,Murder,1,4,White,Bowie,31,South,Lethal Injection,No,No,No,No
+1998,Ricky Sanderson,38,Male,1,Murder,1,4,White,Iredell,20,South,Gas Chamber,No,Yes,No,No
+1998,Joseph Cannon,38,Male,1,Murder,1,4,White,Hays,31,South,Lethal Injection,Yes,No,No,No
+1999,Dobie Williams,38,Male,2,Murder,1,4,White,Sabine Parish,15,South,Lethal Injection,No,No,No,No
+1999,Jess Gillies,38,Male,1,Murder,1,4,White,Maricopa,3,West,Lethal Injection,No,No,No,No
+1999,James Rodden,38,Male,1,Murder,1,4,White,Clay,17,Midwest,Lethal Injection,No,No,No,No
+1999,Ronald Yeatts,38,Male,1,Murder,1,4,White,Pittsylvania,33,South,Lethal Injection,No,No,No,No
+1999,William Little,38,Male,1,Murder,1,4,White,Liberty,31,South,Lethal Injection,No,No,No,No
+1999,Bruce Kilgore,38,Male,2,Murder,1,4,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2000,David Hicks,38,Male,2,Murder,1,4,Black,Freestone,31,South,Lethal Injection,No,No,No,No
+2000,Feltus Taylor,38,Male,2,Murder,1,4,White,East Baton Rouge Parish,15,South,Lethal Injection,No,No,No,No
+2002,Michael Moore,38,Male,1,Murder,1,4,White,Coryell,31,South,Lethal Injection,No,No,No,No
+2002,Gary Etheridge,38,Male,1,Murder,1,4,White,Brazoria,31,South,Lethal Injection,No,No,No,No
+2003,Ivan Murphy,38,Male,1,Murder,1,4,White,Grayson,31,South,Lethal Injection,No,No,No,No
+2004,Norman Cleary,38,Male,1,Murder,1,4,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2004,Jason Byram,38,Male,1,Murder,1,4,White,Richland,28,South,Lethal Injection,No,No,No,No
+2005,Donald Jones,38,Male,2,Murder,1,4,Black,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2005,Marlin Gray,38,Male,2,Murder,1,4,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2005,Charles Thacker,38,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+2007,James Clark,38,Male,1,Murder,1,4,White,Denton,31,South,Lethal Injection,No,No,No,No
+2008,Joseph Gardner,38,Male,2,Murder,1,4,White,Dorchester,28,South,Lethal Injection,No,No,No,No
+2009,Luis Salazar,38,Male,3,Murder,1,4,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2011,Humberto Leal,38,Male,3,Murder,1,4,Latino,Bexar,31,South,Lethal Injection,No,No,No,Yes
+2011,Robert Jackson,38,Male,1,Murder,1,4,White,New Castle,7,South,Lethal Injection,No,No,No,No
+2012,Brett Hartman,38,Male,1,Murder,1,4,White,Summit,24,Midwest,Lethal Injection,No,No,No,No
+2014,Clayton Lockett,38,Male,2,Murder,1,4,White,Kay,25,South,Lethal Injection,No,No,No,No
+1994,Charles Campbell,39,Male,1,Murder,3,4,White,Snohomish,34,West,Hanging,No,No,No,No
+2000,David Gibbs,39,Male,1,Murder,2,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+1990,Winford Stokes,39,Male,2,Murder,1,4,White,Washington,17,Midwest,Lethal Injection,No,No,No,No
+1993,Johnny James,39,Male,1,Murder,1,4,White,Chambers,31,South,Lethal Injection,No,No,No,No
+1995,Darrell Devier,39,Male,1,Murder,1,4,White,Bartow,10,South,Electrocution,No,No,No,No
+1995,Vernon Sattiewhite,39,Male,2,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+1996,Ronald Hoke,39,Male,1,Murder,1,4,White,Petersburg City,33,South,Lethal Injection,No,No,No,No
+1997,Pedro Medina,39,Male,3,Murder,1,4,Black,Orange,9,South,Electrocution,No,No,No,Yes
+1997,David Herman,39,Male,1,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1998,Jeff Emery,39,Male,1,Murder,1,4,White,Brazos,31,South,Lethal Injection,No,No,No,No
+1999,Charles Boyd,39,Male,2,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1999,Kenneth Dunn,39,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1999,Jose Gutierrez,39,Male,3,Murder,1,4,White,Brazos,31,South,Lethal Injection,No,No,No,No
+2000,Gregg Braun,39,Male,1,Murder,1,4,White,Carter,25,South,Lethal Injection,No,No,No,No
+2001,Robert Glock,39,Male,1,Murder,1,4,White,Manatee,9,South,Lethal Injection,No,No,No,No
+2001,Willie Fisher,39,Male,2,Murder,1,4,Black,Forsyth,20,South,Lethal Injection,No,No,No,No
+2001,David Ward,39,Male,2,Murder,1,4,Black,Pitt,20,South,Lethal Injection,No,No,No,No
+2003,Bobby Fields,39,Male,2,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2004,Tyrone Darks,39,Male,2,Murder,1,4,Black,Cleveland,25,South,Lethal Injection,No,No,No,No
+2008,William Murray,39,Male,1,Murder,1,4,White,Kaufman,31,South,Lethal Injection,No,No,No,No
+2009,Daniel Wilson,39,Male,1,Murder,1,4,White,Lorain,24,Midwest,Lethal Injection,No,No,No,No
+2011,Rodney Gray,39,Male,2,Murder,1,4,White,Newton,18,South,Lethal Injection,No,No,No,No
+2012,Rodrigo Hernandez,39,Male,3,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2013,Brian Davis,39,Male,2,Murder,1,4,Black,Kay,25,South,Lethal Injection,No,No,No,No
+1998,Daniel Corwin,40,Male,1,Murder,3,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2003,Richard Dinkins,40,Male,1,Murder,2,4,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+1986,Michael Smith,40,Male,2,Murder,1,4,White,James City County,33,South,Electrocution,No,No,No,No
+1992,Larry Heath,40,Male,1,Murder,1,4,White,Russell,1,South,Electrocution,No,No,No,No
+1995,Hernando Williams,40,Male,2,Murder,1,4,White,Cook,12,Midwest,Lethal Injection,No,No,No,No
+1995,Robert Brecheen,40,Male,1,Murder,1,4,White,Carter,25,South,Lethal Injection,No,No,No,No
+1998,Daniel Remeta,40,Male,4,Murder,1,4,White,Marion,9,South,Electrocution,No,No,No,No
+1998,Louis Truesdale,40,Male,2,Murder,1,4,White,Lancaster,28,South,Lethal Injection,No,No,No,No
+1999,Brian Baldwin,40,Male,2,Murder,1,4,White,Monroe,1,South,Electrocution,No,No,No,No
+2000,Richard Jones,40,Male,1,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2001,Robert Clayton,40,Male,1,Murder,1,4,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2001,Jerald Harjo,40,Male,4,Murder,1,4,Native American,Seminole,25,South,Lethal Injection,No,No,No,No
+2001,Terry Mincey,40,Male,1,Murder,1,4,White,Bibb,10,South,Lethal Injection,No,No,No,No
+2002,Jose santellan,40,Male,3,Murder,1,4,Latino,Kerr,31,South,Lethal Injection,No,No,No,No
+2002,Michael Passaro,40,Male,1,Murder,1,4,White,Horry,28,South,Lethal Injection,No,Yes,No,No
+2003,Larry Jackson,40,Male,2,Murder,1,4,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2005,Gregory Johnson,40,Male,1,Murder,1,4,White,Madison,13,Midwest,Lethal Injection,No,No,No,No
+2006,Jackie Wilson,40,Male,3,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2006,Robert Anderson,40,Male,1,Murder,1,4,White,Potter,31,South,Lethal Injection,No,No,No,No
+2013,Darius Kimbrough,40,Male,2,Murder,1,4,White,Orange,9,South,Lethal Injection,No,No,No,No
+2005,Dennis Bagwell,41,Male,1,Murder,4,4,White,Atascosa,31,South,Lethal Injection,No,No,No,No
+2003,Robert Henry,41,Male,1,Murder,2,4,White,San Patricio,31,South,Lethal Injection,No,No,No,No
+2008,Richard Cooey,41,Male,1,Murder,2,4,White,Summit,24,Midwest,Lethal Injection,No,No,No,No
+1987,Richard Whitley,41,Male,1,Murder,1,4,White,Fairfax City,33,South,Electrocution,No,No,No,No
+1989,Stephen McCoy,41,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1993,Robert Sawyer,41,Male,1,Murder,1,4,White,Jefferson Parish,15,South,Lethal Injection,No,No,No,No
+1994,Larry Anderson,41,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1995,James Free,41,Male,1,Murder,1,4,White,DuPage,12,Midwest,Lethal Injection,No,No,No,No
+1995,Barry Fairchild,41,Male,2,Murder,1,4,White,Pulaski,2,South,Lethal Injection,No,No,No,No
+1997,Richard Brimage,41,Male,1,Murder,1,4,White,Kleberg,31,South,Lethal Injection,No,Yes,No,No
+1997,Michael Elkins,41,Male,1,Murder,1,4,White,Jasper,28,South,Lethal Injection,No,Yes,No,No
+1998,Pedro Muniz,41,Male,3,Murder,1,4,White,Williamson,31,South,Lethal Injection,No,No,No,No
+2000,Malcolm Johnson,41,Male,2,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2000,Michael Roberts,41,Male,2,Murder,1,4,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2001,Byron Parker,41,Male,1,Murder,1,4,White,Douglas,10,South,Lethal Injection,No,No,No,No
+2004,John Roe,41,Male,1,Murder,1,4,White,Franklin,24,Midwest,Lethal Injection,No,No,No,No
+2007,James Filiaggi,41,Male,1,Murder,1,4,White,Lorain,24,Midwest,Lethal Injection,No,No,No,No
+2010,Michael Land,41,Male,1,Murder,1,4,White,Jefferson,1,South,Lethal Injection,No,No,No,No
+2011,Eddie Powell,41,Male,2,Murder,1,4,White,Tuscaloosa,1,South,Lethal Injection,No,No,No,No
+2012,Donnie Roberts,41,Male,1,Murder,1,4,White,Polk,31,South,Lethal Injection,No,No,No,No
+2012,Ramon Hernandez,41,Male,3,Murder,1,4,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+1999,James Beathard,42,Male,1,Murder,3,4,White,Trinity,31,South,Lethal Injection,No,No,No,No
+2002,Rex Mays,42,Male,1,Murder,2,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1989,Theodore Bundy,42,Male,1,Murder,1,4,White,Columbia,9,South,Electrocution,No,No,No,No
+1996,Ronald Bennett,42,Male,2,Murder,1,4,White,Richmond,33,South,Lethal Injection,No,No,No,No
+1997,Clarence Lackey,42,Male,1,Murder,1,4,White,Tom Green,31,South,Lethal Injection,No,No,No,No
+1997,Ralph Feltrop,42,Male,1,Murder,1,4,White,Jefferson,17,Midwest,Lethal Injection,No,No,No,No
+1998,Lesley Gosch,42,Male,1,Murder,1,4,White,Victoria,31,South,Lethal Injection,No,No,No,No
+2001,Vincent Johnson,42,Male,2,Murder,1,4,Black,Pottawatomie,25,South,Lethal Injection,No,No,No,No
+2002,Randall Cannon,42,Male,1,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2003,John Elliott,42,Male,3,Murder,1,4,Latino,Travis,31,South,Lethal Injection,No,No,No,Yes
+2004,Steven Oken,42,Male,1,Murder,1,4,White,Baltimore,16,South,Lethal Injection,No,No,No,No
+2008,Gregory Wright,42,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2008,Denard Manns,42,Male,2,Murder,1,4,White,Bell,31,South,Lethal Injection,No,No,No,No
+2009,Mark McClain,42,Male,1,Murder,1,4,White,Richmond,10,South,Lethal Injection,No,No,No,No
+2010,John Parker,42,Male,1,Murder,1,4,White,Colbert,1,South,Lethal Injection,No,No,No,No
+2013,Ray Thacker,42,Male,1,Murder,1,4,White,Mayes,25,South,Lethal Injection,No,No,No,No
+1997,Michael Sharp,43,Male,1,Murder,2,4,White,Ector,31,South,Lethal Injection,No,No,No,No
+2006,Glenn Benner,43,Male,1,Murder,2,4,White,Summit,24,Midwest,Lethal Injection,No,No,No,No
+2006,Bobby Wilcher,43,Male,1,Murder,2,4,White,Scott,18,South,Lethal Injection,No,No,No,No
+1989,Herbert Richardson,43,Male,2,Murder,1,4,Black,Houston,1,South,Electrocution,No,No,No,No
+1989,Arthur Julius,43,Male,2,Murder,1,4,Black,Montgomery,1,South,Electrocution,No,No,No,No
+1992,Nollie Martin,43,Male,1,Murder,1,4,White,Palm Beach,9,South,Electrocution,No,No,No,No
+1994,Harold Otey,43,Male,2,Murder,1,4,White,Douglas,21,Midwest,Electrocution,No,No,No,No
+1995,Duncan McKenzie,43,Male,1,Murder,1,4,White,Pondera,19,West,Lethal Injection,No,No,No,No
+1997,Aua Lauti,43,Male,5,Murder,1,4,Asian,Harris,31,South,Lethal Injection,No,No,No,No
+1998,John Arnold,43,Male,1,Murder,1,4,Black,Beaufort,28,South,Lethal Injection,No,No,No,No
+1998,John Plath,43,Male,1,Murder,1,4,Black,Beaufort,28,South,Lethal Injection,No,No,No,No
+1998,Thomas Thompson,43,Male,1,Murder,1,4,White,Orange,4,West,Lethal Injection,No,No,No,No
+1999,Danny Barber,43,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1999,Richard Smith,43,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,Yes,No,No
+1999,Cornel Cooks,43,Male,2,Murder,1,4,White,Comanche,25,South,Lethal Injection,No,No,No,No
+2000,Tommy Jackson,43,Male,2,Murder,1,4,White,Williamson,31,South,Lethal Injection,No,No,No,No
+2000,Ricky McGinn,43,Male,1,Murder,1,4,White,Brown,31,South,Lethal Injection,No,No,No,No
+2001,Clifton White,43,Male,1,Murder,1,4,White,Mecklenburg,20,South,Lethal Injection,No,No,No,No
+2001,John Rose,43,Male,1,Murder,1,4,White,Haywood,20,South,Lethal Injection,No,No,No,No
+2002,Jermarr Arnold,43,Male,2,Murder,1,4,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+2002,Rigoberto Sanchez-Velasco,43,Male,3,Murder,1,4,Latino,Miami-Dade,9,South,Lethal Injection,No,Yes,No,Yes
+2003,Michael Thompson,43,Male,1,Murder,1,4,White,Blount,1,South,Lethal Injection,No,No,No,No
+2003,James Colburn,43,Male,1,Murder,1,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2003,Don Hawkins,43,Male,1,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2003,Christopher Black,43,Male,2,Murder,1,4,Black,Bell,31,South,Lethal Injection,No,No,No,No
+2006,Dexter Vinson,43,Male,2,Murder,1,4,White,Portsmouth City,33,South,Lethal Injection,No,No,No,No
+2010,Lawrence Reynolds,43,Male,1,Murder,1,4,White,Summit,24,Midwest,Lethal Injection,No,No,No,No
+2013,Jerry Martin,43,Male,1,Murder,1,4,White,Leon,31,South,Lethal Injection,No,No,No,No
+2014,Michael Worthington,43,Male,1,Murder,1,4,White,St. Charles,17,Midwest,Lethal Injection,No,No,No,No
+2014,Chadwick Banks,43,Male,2,Murder,1,4,Black,Leon,9,South,Lethal Injection,No,No,No,No
+2016,Christopher Brooks,43,Male,1,Murder,1,4,White,Jefferson,1,South,Lethal Injection,No,No,No,No
+1987,Richard Tucker,44,Male,2,Murder,1,4,White,Bibb,10,South,Electrocution,No,No,No,No
+1989,George Mercer,44,Male,1,Murder,1,4,White,Cass,17,Midwest,Lethal Injection,No,No,No,No
+1993,David Pruett,44,Male,1,Murder,1,4,White,Virginia Beach City,33,South,Electrocution,No,No,No,No
+1995,Jesse Jacobs,44,Male,1,Murder,1,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+1995,Anthony LaRette,44,Male,1,Murder,1,4,White,Warren,17,Midwest,Lethal Injection,No,No,No,No
+1996,Lem Tuggle,44,Male,1,Murder,1,4,White,Smyth,33,South,Lethal Injection,No,No,No,No
+1997,Harold McQueen,44,Male,1,Murder,1,4,White,Madison,14,South,Electrocution,No,No,No,No
+1997,Dawud Majid Mu'Min,44,Male,2,Murder,1,4,White,Prince William,33,South,Lethal Injection,No,No,No,No
+1998,Roderick Abeyta,44,Male,3,Murder,1,4,White,Clark,23,West,Lethal Injection,No,Yes,No,No
+1999,Charles Rector,44,Male,2,Murder,1,4,White,Travis,31,South,Lethal Injection,No,No,No,No
+1999,Leroy Drayton,44,Male,2,Murder,1,4,White,Charleston,28,South,Lethal Injection,No,No,No,No
+2000,Robert Coe,44,Male,1,Murder,1,4,White,Weakley,30,South,Lethal Injection,No,No,No,No
+2002,Jessie Patrick,44,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2003,David Brewer,44,Male,1,Murder,1,4,White,Greene,24,Midwest,Lethal Injection,No,No,No,No
+2004,Charles Singleton,44,Male,2,Murder,1,4,White,Ashley,2,South,Lethal Injection,No,No,No,No
+2005,Bryan Wolfe,44,Male,2,Murder,1,4,Black,Jefferson,31,South,Lethal Injection,No,No,No,No
+2005,Timothy Johnston,44,Male,1,Murder,1,4,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2009,Willie McNair,44,Male,2,Murder,1,4,White,Montgomery,1,South,Lethal Injection,No,No,No,No
+2009,Bobby Woods,44,Male,1,Murder,1,4,White,Llano,31,South,Lethal Injection,No,No,No,No
+2012,Jonathan Green,44,Male,2,Murder,1,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2005,Michael Ross,45,Male,1,Murder,4,4,White,New London,6,Northeast,Lethal Injection,No,Yes,No,No
+2000,Darrell Rich,45,Male,4,Murder,3,4,White,Yolo,4,West,Lethal Injection,No,No,No,No
+1997,Benjamin Stone,45,Male,1,Murder,2,4,White,Nueces,31,South,Lethal Injection,No,Yes,No,No
+1992,Robert Black,45,Male,1,Murder,1,4,White,Brazos,31,South,Lethal Injection,No,No,No,No
+1994,William Hance,45,Male,2,Murder,1,4,Black,Muscogee,10,South,Electrocution,No,No,No,No
+1996,Richard Townes,45,Male,2,Murder,1,4,White,Virginia Beach City,33,South,Lethal Injection,No,No,No,No
+1996,Kenneth Granviel,45,Male,2,Murder,1,4,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+1996,Luis Mata,45,Male,3,Murder,1,4,White,Maricopa,3,West,Lethal Injection,No,No,No,No
+1998,Jose Villafuerte,45,Male,3,Murder,1,4,Latino,Maricopa,3,West,Lethal Injection,No,No,No,Yes
+2001,Terry Clark,45,Male,1,Murder,1,4,White,Grant,22,West,Lethal Injection,No,Yes,No,No
+2004,Lewis Williams,45,Male,2,Murder,1,4,White,Cuyahoga,24,Midwest,Lethal Injection,No,No,No,No
+2005,Eric Nance,45,Male,1,Murder,1,4,White,Hot Spring,2,South,Lethal Injection,No,No,No,No
+2006,Richard Hinojosa,45,Male,3,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2008,Robert Hudson,45,Male,2,Murder,1,4,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+2009,John Marek,45,Male,1,Murder,1,4,White,Broward,9,South,Lethal Injection,No,No,No,No
+2010,Martin Grossman,45,Male,1,Murder,1,4,White,Pinellas,9,South,Lethal Injection,No,No,No,No
+2011,Emmanuel Hammond,45,Male,2,Murder,1,4,White,Fulton,10,South,Lethal Injection,No,No,No,No
+2014,Eddie Davis,45,Male,1,Murder,1,4,White,Polk,9,South,Lethal Injection,No,No,No,No
+1992,Olan Robison,46,Male,1,Murder,3,4,White,Stephens,25,South,Lethal Injection,No,No,No,No
+1999,David Long,46,Male,1,Murder,3,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2004,Edward Lagrone,46,Male,2,Murder,3,4,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2014,John Winfield,46,Male,2,Murder,2,4,Black,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+1984,Timothy Baldwin,46,Male,1,Murder,1,4,White,Ouachita Parish,15,South,Electrocution,No,No,No,No
+1992,Justin May,46,Male,1,Murder,1,4,White,Brazoria,31,South,Lethal Injection,No,No,No,No
+1993,Markham Duff-Smith,46,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1998,Gerald Stano,46,Male,1,Murder,1,4,White,Volusia,9,South,Electrocution,No,No,No,No
+1999,John Moody,46,Male,1,Murder,1,4,White,Taylor,31,South,Lethal Injection,No,No,No,No
+1999,Jessie Wise,46,Male,2,Murder,1,4,Black,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+2001,David Dawson,46,Male,1,Murder,1,4,White,Kent,7,South,Lethal Injection,No,No,No,No
+2002,Alton Coleman,46,Male,2,Murder,1,4,White,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2003,John Daniels,46,Male,2,Murder,1,4,Black,Mecklenburg,20,South,Lethal Injection,No,No,No,No
+2004,Windel Workman,46,Male,1,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2006,Angel Resendiz,46,Male,3,Murder,1,4,Latino,Harris,31,South,Lethal Injection,No,No,No,Yes
+2007,Darrell Grayson,46,Male,2,Murder,1,4,White,Shelby,1,South,Lethal Injection,No,No,No,No
+2007,Frank Welch,46,Male,1,Murder,1,4,White,Garvin,25,South,Lethal Injection,No,No,No,No
+2010,Darryl Durr,46,Male,2,Murder,1,4,White,Cuyahoga,24,Midwest,Lethal Injection,No,No,No,No
+2011,Cary Kerr,46,Male,1,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2011,Guadalupe Esparza,46,Male,3,Murder,1,4,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2012,Timothy Stemple,46,Male,1,Murder,1,4,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2013,Steve Smith,46,Male,1,Murder,1,4,White,Richland,24,Midwest,Lethal Injection,No,No,No,No
+2015,Manuel Vasquez,46,Male,3,Murder,1,4,Latino,Bexar,31,South,Lethal Injection,No,No,No,No
+2007,James Jackson,47,Male,2,Murder,3,4,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1996,Larry Bell,47,Male,1,Murder,2,4,White,Lexington,28,South,Electrocution,No,No,No,No
+2004,James Tucker,47,Male,1,Murder,2,4,White,Calhoun,28,South,Electrocution,No,No,No,No
+2004,Stephen Vrabel,47,Male,1,Murder,2,4,White,Mahoning,24,Midwest,Lethal Injection,No,Yes,No,No
+2015,Richard Strong,47,Male,2,Murder,2,4,Black,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+1985,Carroll Cole,47,Male,1,Murder,1,4,White,Clark,23,West,Lethal Injection,No,Yes,No,No
+1997,Larry White,47,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1998,Jerry Hogue,47,Male,1,Murder,1,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1998,Danny King,47,Male,1,Murder,1,4,White,Roanoke,33,South,Lethal Injection,No,No,No,No
+1998,John Duvall,47,Male,1,Murder,1,4,White,Stephens,25,South,Lethal Injection,No,No,No,No
+2002,Gerald Casey,47,Male,1,Murder,1,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2003,Richard Fox,47,Male,1,Murder,1,4,White,Wood,24,Midwest,Lethal Injection,No,No,No,No
+2003,Roger Vaughn,47,Male,1,Murder,1,4,White,Wilbarger,31,South,Lethal Injection,No,No,No,No
+2004,Robert Hicks,47,Male,1,Murder,1,4,White,Spalding,10,South,Lethal Injection,No,No,No,No
+2004,Robert Morrow,47,Male,1,Murder,1,4,White,Liberty,31,South,Lethal Injection,No,No,No,No
+2005,William Smith,47,Male,2,Murder,1,4,Black,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2005,Glen Ocha,47,Male,1,Murder,1,4,White,Osceola,9,South,Lethal Injection,No,Yes,No,No
+2005,Wesley Baker,47,Male,2,Murder,1,4,White,Harford,16,South,Lethal Injection,No,No,No,No
+2006,Daryl Mack,47,Male,2,Murder,1,4,White,Washoe,23,West,Lethal Injection,No,Yes,No,No
+2008,Eric Nenno,47,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+2010,Gerald Bordelon,47,Male,1,Murder,1,4,White,Livingston Parish,15,South,Lethal Injection,No,Yes,No,No
+2011,Martin Link,47,Male,1,Murder,1,4,White,St. Louis City,17,Midwest,Lethal Injection,No,No,No,No
+2012,Cleve Foster,47,Male,1,Murder,1,4,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2014,Michael Taylor,47,Male,2,Murder,1,4,White,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+2015,Charles Warner,47,Male,2,Murder,1,4,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2015,Walter Storey,47,Male,1,Murder,1,4,White,St. Charles,17,Midwest,Lethal Injection,No,No,No,No
+2016,Kenneth Fults,47,Male,2,Murder,1,4,White,Spalding,10,South,Lethal Injection,No,No,No,No
+2000,Earl Heiselbertz,48,Male,1,Murder,2,4,White,Sabine,31,South,Lethal Injection,No,No,No,No
+2000,Wayne Mason,48,Male,1,Murder,2,4,White,Smith,31,South,Lethal Injection,No,No,No,No
+1996,Ellis Felker,48,Male,1,Murder,1,4,White,Houston,10,South,Electrocution,No,No,No,No
+2002,Stephen Anderson,48,Male,1,Murder,1,4,White,San Bernardino,4,West,Lethal Injection,No,No,No,No
+2003,Amos King,48,Male,2,Murder,1,4,White,Pinellas,9,South,Lethal Injection,No,No,No,No
+2005,Bill Benefiel,48,Male,1,Murder,1,4,White,Vigo,13,Midwest,Lethal Injection,No,No,No,No
+2013,Carl Blue,48,Male,2,Murder,1,4,Black,Brazos,31,South,Lethal Injection,No,No,No,No
+2014,Paul Goodwin,48,Male,1,Murder,1,4,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2003,John Hooker,49,Male,2,Murder,2,4,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2005,John Hicks,49,Male,2,Murder,2,4,Black,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2010,Melbert Ford,49,Male,1,Murder,2,4,White,Newton,10,South,Lethal Injection,No,No,No,No
+1995,Jimmie Jeffers,49,Male,1,Murder,1,4,White,Pima,3,West,Lethal Injection,No,No,No,No
+1999,Marion Pruett,49,Male,1,Murder,1,4,White,Crawford,2,South,Lethal Injection,No,No,No,No
+2006,Rocky Barton,49,Male,1,Murder,1,4,White,Warren,24,Midwest,Lethal Injection,No,Yes,No,No
+2006,Eric Patton,49,Male,2,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2007,Michael Richard,49,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+2008,Earl Berry,49,Male,1,Murder,1,4,White,Chickasaw,18,South,Lethal Injection,No,No,No,No
+2009,Danny Bradley,49,Male,1,Murder,1,4,White,Calhoun,1,South,Lethal Injection,No,No,No,No
+2010,Michael Benge,49,Male,1,Murder,1,4,White,Butler,24,Midwest,Lethal Injection,No,No,No,No
+2011,Richard Bible,49,Male,1,Murder,1,4,White,Coconino,3,West,Lethal Injection,No,No,No,No
+2012,Samuel Lopez,49,Male,3,Murder,1,4,Latino,Maricopa,3,West,Lethal Injection,No,No,No,No
+2014,Tommy Sells,49,Male,1,Murder,1,4,White,Val Verde,31,South,Lethal Injection,No,No,No,No
+2000,Orien Joiner,50,Male,1,Murder,2,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1994,Jonas Whitmore,50,Male,1,Murder,1,4,White,Arkansas,2,South,Lethal Injection,No,No,No,No
+1995,Harold Lane,50,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1997,Billy Woods,50,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+1999,Manuel Babbitt,50,Male,2,Murder,1,4,White,Sacramento,4,West,Lethal Injection,No,No,No,No
+2001,Adolph Hernandez,50,Male,3,Murder,1,4,Latino,Lubbock,31,South,Lethal Injection,No,No,No,No
+2005,George Hopper,50,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2010,Holly Wood,50,Male,2,Murder,1,4,Black,Pike,1,South,Lethal Injection,No,No,No,No
+2013,Marshall Gore,50,Male,1,Murder,1,4,White,Columbia,9,South,Lethal Injection,No,No,No,No
+2015,Roderick Nunley,50,Male,2,Murder,1,4,White,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+2015,Marcus Johnson,50,Male,1,Murder,1,4,White,Dougherty,10,South,Lethal Injection,No,No,No,No
+1999,David Brown,51,Male,2,Murder,2,4,White,Union,20,South,Lethal Injection,No,No,No,No
+1995,Billy Gardner,51,Male,1,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+1995,Samuel Hawkins,51,Male,2,Murder,1,4,White,Lubbock,31,South,Lethal Injection,No,No,No,No
+1997,William Woratzeck,51,Male,1,Murder,1,4,White,Pinal,3,West,Lethal Injection,No,No,No,No
+1999,Willis Barnes,51,Male,2,Murder,1,4,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1999,Everett Mueller,51,Male,1,Murder,1,4,White,Chesterfield,33,South,Lethal Injection,No,No,No,No
+1999,Jerry McFadden,51,Male,1,Murder,1,4,White,Upshur,31,South,Lethal Injection,No,No,No,No
+2000,James Robedeaux,51,Male,4,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2002,Jessie Williams,51,Male,1,Murder,1,4,White,Jackson,18,South,Lethal Injection,No,No,No,No
+2004,Johnny Robinson,51,Male,2,Murder,1,4,White,St. Johns,9,South,Lethal Injection,No,No,No,No
+2004,Sammy Perkins,51,Male,2,Murder,1,4,Black,Pitt,20,South,Lethal Injection,No,No,No,No
+2005,Vernon Brown,51,Male,2,Murder,1,4,Black,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2006,Sedley Alley,51,Male,1,Murder,1,4,White,Shelby,30,South,Lethal Injection,No,No,No,No
+2009,Wayne Tompkins,51,Male,1,Murder,1,4,White,Hillsborough,9,South,Lethal Injection,No,No,No,No
+2009,Johnny Johnson,51,Male,2,Murder,1,4,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2009,Michael Riley,51,Male,2,Murder,1,4,White,Wood,31,South,Lethal Injection,No,No,No,No
+2009,Kenneth Biros,51,Male,1,Murder,1,4,White,Trumbull,24,Midwest,Lethal Injection,No,No,No,No
+2013,William Happ,51,Male,1,Murder,1,4,White,Lake,9,South,Lethal Injection,No,Yes,No,No
+1995,Leon Moser,52,Male,1,Murder,3,4,White,Montgomery,27,Northeast,Lethal Injection,No,Yes,No,No
+2001,Ronald Fluke,52,Male,1,Murder,3,4,White,Tulsa,25,South,Lethal Injection,No,Yes,No,No
+1998,Kenneth McDuff,52,Male,1,Murder,1,4,White,McLennan,31,South,Lethal Injection,No,No,No,No
+2001,Caruthers Alexander,52,Male,2,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2002,Wallace Fugate,52,Male,1,Murder,1,4,White,Putnam,10,South,Lethal Injection,No,No,No,No
+2005,Kenneth Turrentine,52,Male,2,Murder,1,4,Black,Tulsa,25,South,Lethal Injection,No,No,No,No
+2008,Jessie Cummings,52,Male,1,Murder,1,4,White,Coal,25,South,Lethal Injection,No,No,No,No
+2010,Cal Brown,52,Male,1,Murder,1,4,White,King,34,West,Lethal Injection,No,No,No,No
+2011,Leroy White,52,Male,2,Murder,1,4,Black,Madison,1,South,Lethal Injection,No,No,No,No
+2013,Kimberly McCarthy,52,Female,2,Murder,1,4,White,Dallas,31,South,Lethal Injection,No,No,No,No
+2014,Kenneth Hogan,52,Male,1,Murder,1,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2013,Ronald Lott,53,Male,2,Murder,2,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+1997,Benjamin Boyle,53,Male,1,Murder,1,4,White,Potter,31,South,Lethal Injection,No,No,No,No
+1997,Gary Davis,53,Male,1,Murder,1,4,White,Adams,5,West,Lethal Injection,No,No,No,No
+1999,Arthur Boyd,53,Male,1,Murder,1,4,White,Surry,20,South,Lethal Injection,No,No,No,No
+2000,John Satterwhite,53,Male,2,Murder,1,4,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2003,Louis Jones*,53,Male,2,Murder,1,4,White,,8,South,Lethal Injection,No,No,Yes,No
+2008,William Lynd,53,Male,1,Murder,1,4,White,Chatham,10,South,Lethal Injection,No,No,No,No
+2009,Reginald Perkins,53,Male,2,Murder,1,4,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2012,Richard Leavitt,53,Male,1,Murder,1,4,White,Bingham,11,West,Lethal Injection,No,No,No,No
+2014,Dennis McGuire,53,Male,1,Murder,1,4,White,Preble,24,Midwest,Lethal Injection,No,No,No,No
+2016,Oscar Bolin,53,Male,1,Murder,1,4,White,Pasco,9,South,Lethal Injection,No,No,No,No
+1999,Allen Davis,54,Male,1,Murder,3,4,White,St. Johns,9,South,Electrocution,No,No,No,No
+2003,Larry Hayes,54,Male,1,Murder,2,4,"1 White, 1 Black",Montgomery,31,South,Lethal Injection,No,Yes,No,No
+2011,Paul Rhoades,54,Male,1,Murder,2,4,White,Bingham,11,West,Lethal Injection,No,No,No,No
+2005,Alan Matheney,54,Male,1,Murder,1,4,White,Lake,13,Midwest,Lethal Injection,No,No,No,No
+2010,John Alba,54,Male,3,Murder,1,4,Latino,Collin,31,South,Lethal Injection,No,No,No,No
+2016,Steven Spears,54,Male,1,Murder,1,4,White,Lumpkin,10,South,Lethal Injection,No,Yes,No,No
+1999,Gary Heidnick,55,Male,1,Murder,2,4,Black,Philadelphia,27,Northeast,Lethal Injection,No,Yes,No,No
+2014,Robert Henry,55,Male,2,Murder,2,4,"1 White, 1 Black",Broward,9,South,Lethal Injection,No,No,No,No
+1996,Emmet Nave,55,Male,4,Murder,1,4,White,St. Charles,17,Midwest,Lethal Injection,No,No,No,No
+1997,Joseph O'Dell,55,Male,1,Murder,1,4,White,Virginia Beach City,33,South,Lethal Injection,No,No,No,No
+2001,Dennis Dowthitt,55,Male,1,Murder,1,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2003,James Brown,55,Male,1,Murder,1,4,White,Gwinnett,10,South,Lethal Injection,No,No,No,No
+2005,Melvin White,55,Male,1,Murder,1,4,White,Pecos,31,South,Lethal Injection,No,No,No,No
+2011,Roy Blankenship,55,Male,1,Murder,1,4,White,Chatham,10,South,Lethal Injection,No,No,No,No
+2015,David Zink,55,Male,1,Murder,1,4,White,St. Clair,17,Midwest,Lethal Injection,No,No,No,No
+1998,Wilburn Henderson,56,Male,1,Murder,1,4,White,Sebastian,2,South,Lethal Injection,No,No,No,No
+1999,James Earhart,56,Male,1,Murder,1,4,White,Brazos,31,South,Lethal Injection,No,No,No,No
+2002,James Powell,56,Male,1,Murder,1,4,White,Newton,31,South,Lethal Injection,No,No,No,No
+2004,Terry Dennis,56,Male,1,Murder,1,4,White,Washoe,23,West,Lethal Injection,No,Yes,No,No
+2007,Michael Griffith,56,Male,1,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+2011,Donald Beaty,56,Male,1,Murder,1,4,White,Maricopa,3,West,Lethal Injection,No,No,No,No
+2012,Garry Allen,56,Male,2,Murder,1,4,Black,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2013,Elmer Carroll,56,Male,1,Murder,1,4,White,Orange,9,South,Lethal Injection,No,No,No,No
+2005,Jimmy Slaughter,57,Male,1,Murder,2,4,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+1999,Ignacio Ortiz,57,Male,3,Murder,1,4,Latino,Pima,3,West,Lethal Injection,No,No,No,No
+2004,Eddie Crawford,57,Male,1,Murder,1,4,White,Spalding,10,South,Lethal Injection,No,No,No,No
+2006,Arthur Rutherford,57,Male,1,Murder,1,4,White,Santa Rosa,9,South,Lethal Injection,No,No,No,No
+2008,Jack Alderman,57,Male,1,Murder,1,4,White,Chatham,10,South,Lethal Injection,No,No,No,No
+2014,William Rousan,57,Male,1,Murder,1,4,White,Washington,17,Midwest,Lethal Injection,No,No,No,No
+2015,Robert Ladd,57,Male,2,Murder,1,4,White,Smith,31,South,Lethal Injection,No,No,No,No
+1993,David Holland,58,Male,1,Murder,1,4,White,Jefferson,31,South,Lethal Injection,No,No,No,No
+1995,Charles Albanese,58,Male,1,Murder,1,4,White,McHenry,12,Midwest,Lethal Injection,No,No,No,No
+2001,James Elledge,58,Male,1,Murder,1,4,White,Snohomish,34,West,Lethal Injection,No,Yes,No,No
+2004,James Reid,58,Male,2,Murder,1,4,Black,Montgomery,33,South,Lethal Injection,No,No,No,No
+2005,William Powell,58,Male,1,Murder,1,4,White,Cleveland,20,South,Lethal Injection,No,No,No,No
+2012,David Gore,58,Male,1,Murder,1,4,White,Pinellas,9,South,Lethal Injection,No,No,No,No
+2014,Marcus Wellons,58,Male,2,Murder,1,4,Black,Cobb,10,South,Lethal Injection,No,No,No,No
+2015,Jerry Correll,59,Male,1,Murder,4,4,White,Orange,9,South,Lethal Injection,No,No,No,No
+1993,Clifford Phillips,59,Male,2,Murder,1,4,White,Harris,31,South,Lethal Injection,No,No,No,No
+2002,Richard Kutzner,59,Male,1,Murder,1,4,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+2013,Larry Mann,59,Male,1,Murder,1,4,White,Pinellas,9,South,Lethal Injection,No,No,No,No
+2014,Jeffrey Ferguson,59,Male,1,Murder,1,4,White,St. Charles,17,Midwest,Lethal Injection,No,No,No,No
+2012,Richard Stokley,60,Male,1,Murder,2,4,White,Cochise,3,West,Lethal Injection,No,No,No,No
+2009,Larry Elliott,60,Male,1,Murder,1,4,White,Prince William,33,South,Electrocution,No,No,No,No
+2012,Donald Moeller,60,Male,1,Murder,1,4,White,Minnehaha,29,Midwest,Lethal Injection,No,No,No,No
+2013,Anthony Banks,60,Male,2,Murder,1,4,Asian,Tulsa,25,South,Lethal Injection,No,No,No,No
+2005,Donald Beardslee,61,Male,1,Murder,2,4,White,San Mateo,4,West,Lethal Injection,No,No,No,No
+1990,James Hamblen,61,Male,1,Murder,1,4,White,Duval,9,South,Electrocution,No,No,No,No
+1997,Robert Williams,61,Male,2,Murder,1,4,White,Sarpy,21,Midwest,Electrocution,No,No,No,No
+1999,Ralph Davis,61,Male,2,Murder,1,4,White,Butler,17,Midwest,Lethal Injection,No,No,No,No
+1999,Stanley Faulder,61,Male,1,Murder,1,4,White,Gregg,31,South,Lethal Injection,No,No,No,Yes
+2001,Lois Smith,61,Female,1,Murder,1,4,White,Sequoyah,25,South,Lethal Injection,No,No,No,No
+2006,Willie Brown,61,Male,2,Murder,1,4,Black,Martin,20,South,Lethal Injection,No,No,No,No
+2012,William Mitchell,61,Male,2,Murder,1,4,White,Harrison,18,South,Lethal Injection,No,No,No,No
+1999,Clydell Coleman,62,Male,2,Murder,1,4,Black,McLennan,31,South,Lethal Injection,No,No,No,No
+2000,James Hampton,62,Male,1,Murder,1,4,White,Callaway,17,Midwest,Lethal Injection,No,Yes,No,No
+2002,Robert Buell,62,Male,1,Murder,1,4,White,Wayne,24,Midwest,Lethal Injection,No,No,No,No
+2009,James Callahan,62,Male,1,Murder,1,4,White,Calhoun,1,South,Lethal Injection,No,No,No,No
+2009,Jack Trawick,62,Male,1,Murder,1,4,White,Jefferson,1,South,Lethal Injection,No,Yes,No,No
+2010,Paul Woodward,62,Male,1,Murder,1,4,White,Perry,18,South,Lethal Injection,No,No,No,No
+2007,John Hightower,63,Male,2,Murder,3,4,Black,Morgan,10,South,Lethal Injection,No,No,No,No
+2002,Linroy Bottoson,63,Male,2,Murder,1,4,Black,Orange,9,South,Lethal Injection,No,No,No,No
+2004,Robert Bryan,63,Male,1,Murder,1,4,White,Beckham,25,South,Lethal Injection,No,No,No,No
+2010,Thomas Whisenhant,63,Male,1,Murder,1,4,White,Mobile,1,South,Lethal Injection,No,No,No,No
+2012,Robert Moormann,63,Male,1,Murder,1,4,White,Pinal,3,West,Lethal Injection,No,No,No,No
+2014,John Henry,63,Male,2,Murder,1,4,White,Pasco,9,South,Lethal Injection,No,No,No,No
+2011,Oba Chandler,65,Male,1,Murder,3,4,White,Hillsborough,9,South,Lethal Injection,No,No,No,No
+2009,Robert Newland,65,Male,1,Murder,1,4,White,Glynn,10,South,Lethal Injection,No,No,No,No
+2012,Robert Waterhouse,65,Male,1,Murder,1,4,White,Pinellas,9,South,Lethal Injection,No,No,No,No
+2002,William Chappell,66,Male,1,Murder,2,4,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2005,Elias Syriani,67,Male,1,Murder,1,4,,Mecklenburg,20,South,Lethal Injection,No,No,No,No
+2010,Gerald Holland,72,Male,1,Murder,1,4,White,Chickasaw,18,South,Lethal Injection,No,No,No,No
+2004,James Hubbard,74,Male,1,Murder,1,4,White,Tuscaloosa,1,South,Lethal Injection,No,No,No,No
+2005,John Nixon,77,Male,1,Murder,1,4,White,Rankin,18,South,Lethal Injection,No,No,No,No
+1981,Steven Judy,24,Male,1,Murder,4,6,White,Marion,13,Midwest,Electrocution,No,Yes,No,No
+1986,James Roach,25,Male,1,Murder,2,6,White,Richland,28,South,Electrocution,Yes,No,No,No
+1987,Jimmy Glass,25,Male,1,Murder,2,6,White,Lafayette Parish,15,South,Electrocution,No,No,No,No
+1999,Alvaro Calambro,25,Male,5,Murder,2,6,White,Washoe,23,West,Lethal Injection,No,Yes,No,Yes
+2001,Christopher Beck,26,Male,1,Murder,3,6,White,Arlington,33,South,Lethal Injection,No,No,No,No
+1998,Jeremy Sagastegui,27,Male,1,Murder,3,6,"2 White, 1 Latino",Benton,34,West,Lethal Injection,No,Yes,No,No
+2008,Kevin Watts,27,Male,2,Murder,3,6,Asian,Bexar,31,South,Lethal Injection,No,No,No,No
+1999,Mark Sheppard,27,Male,2,Murder,2,6,White,Chesterfield,33,South,Lethal Injection,No,No,No,No
+2001,Jason Massey,27,Male,1,Murder,2,6,White,Ellis,31,South,Lethal Injection,No,No,No,No
+2006,Jermaine Herron,27,Male,2,Murder,2,6,White,Refugio,31,South,Lethal Injection,No,No,No,No
+1985,John Young,28,Male,2,Murder,3,6,White,Bibb,10,South,Electrocution,No,No,No,No
+2006,Darrell Ferguson,28,Male,1,Murder,3,6,White,Montgomery,24,Midwest,Lethal Injection,No,Yes,No,No
+1985,James Briley,28,Male,2,Murder,2,6,Black,Richmond City,33,South,Electrocution,No,No,No,No
+2000,Christina Riggs,28,Female,1,Murder,2,6,White,Pulaski,2,South,Lethal Injection,No,Yes,No,No
+1998,Douglas Buchanan,29,Male,1,Murder,4,6,White,Amherst,33,South,Lethal Injection,No,No,No,No
+1999,Sean Sellers,29,Male,1,Murder,3,6,White,Oklahoma,25,South,Lethal Injection,Yes,No,No,No
+1985,Joseph Shaw,29,Male,1,Murder,2,6,White,Richland,28,South,Electrocution,No,No,No,No
+2006,Derrick Frazier,29,Male,2,Murder,2,6,White,Refugio,31,South,Lethal Injection,No,No,No,No
+2008,Carlton Turner,29,Male,2,Murder,2,6,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+2001,Clay Smith,30,Male,1,Murder,5,6,White,Jefferson,2,South,Lethal Injection,No,Yes,No,No
+1998,Leopoldo Narvaiz,30,Male,3,Murder,4,6,White,Hays,31,South,Lethal Injection,No,No,No,No
+2004,Edward Green,30,Male,2,Murder,2,6,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2007,Newton Anderson,30,Male,1,Murder,2,6,White,Smith,31,South,Lethal Injection,No,No,No,No
+2007,Ryan Dickson,30,Male,1,Murder,2,6,White,Potter,31,South,Lethal Injection,No,No,No,No
+1999,Andrew Cantu,31,Male,3,Murder,3,6,White,Taylor,31,South,Lethal Injection,No,No,No,No
+2003,Samuel Gallamore,31,Male,1,Murder,3,6,White,Comal,31,South,Lethal Injection,No,No,No,No
+2010,Brandon Rhode,31,Male,1,Murder,3,6,White,Jones,10,South,Lethal Injection,No,No,No,No
+1994,Keith Wells,31,Male,1,Murder,2,6,White,Ada,11,West,Lethal Injection,No,Yes,No,No
+1998,Terry Langford,31,Male,1,Murder,2,6,White,Powell,19,West,Lethal Injection,No,No,No,No
+2011,Steven Woods,31,Male,1,Murder,2,6,White,Denton,31,South,Lethal Injection,No,No,No,No
+1985,David Martin,32,Male,1,Murder,4,6,White,Lafourche Parish,15,South,Electrocution,No,No,No,No
+2007,DaRoyce Mosley,32,Male,2,Murder,4,6,White,Gregg,31,South,Lethal Injection,No,No,No,No
+2007,Clifford Kimmel,32,Male,1,Murder,3,6,White,Bexar,31,South,Lethal Injection,No,No,No,No
+2014,Miguel Paredes,32,Male,3,Murder,3,6,"1 White, 2 Latino",Bexar,31,South,Lethal Injection,No,No,No,Yes
+2015,Derrick Charles,32,Male,2,Murder,3,6,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1992,David Clark,32,Male,1,Murder,2,6,White,Brazos,31,South,Lethal Injection,No,No,No,No
+2003,Scott Hain,32,Male,1,Murder,2,6,White,Creek,25,South,Lethal Injection,Yes,No,No,No
+2010,Michael Sigala,32,Male,3,Murder,2,6,Latino,Collin,31,South,Lethal Injection,No,No,No,No
+2006,Marion Dudley,33,Male,2,Murder,3,6,Latino,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Earl Behringer,33,Male,1,Murder,2,6,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2003,Harold McElmurry,33,Male,1,Murder,2,6,White,McIntosh,25,South,Lethal Injection,No,No,No,No
+2000,Robert Carter,34,Male,2,Murder,6,6,Black,Bastrop,31,South,Lethal Injection,No,No,No,No
+1988,Leslie Lowenfield,34,Male,2,Murder,5,6,Black,Jefferson Parish,15,South,Electrocution,No,No,No,Yes
+2012,Jan Brawner,34,Male,1,Murder,4,6,White,Tate,18,South,Lethal Injection,No,No,No,No
+1984,David Washington,34,Male,2,Murder,3,6,"2 White, 1 Black",Miami-Dade,9,South,Electrocution,No,No,No,No
+1987,Dale Selby,34,Male,2,Murder,3,6,White,Weber,32,West,Lethal Injection,No,No,No,No
+1997,James Davis,34,Male,2,Murder,3,6,Black,Travis,31,South,Lethal Injection,No,No,No,No
+2005,Shannon Thomas,34,Male,2,Murder,3,6,"1 White, 2 Latino",Harris,31,South,Lethal Injection,No,No,No,No
+1992,Willie Jones,34,Male,2,Murder,2,6,Black,Charles City,33,South,Electrocution,No,No,No,No
+1992,John Gardner,34,Male,1,Murder,2,6,White,Forsyth,20,South,Lethal Injection,No,No,No,No
+1995,Phillip Ingle,34,Male,1,Murder,2,6,White,Rutherford,20,South,Lethal Injection,No,Yes,No,No
+2004,Mark Bailey,34,Male,1,Murder,2,6,White,Hampton City,33,South,Lethal Injection,No,No,No,No
+2009,James Martinez,34,Male,3,Murder,2,6,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2009,Terry Hankins,34,Male,1,Murder,2,6,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+1993,James Clark,35,Male,1,Murder,4,6,White,Cochise,3,West,Lethal Injection,No,No,No,No
+2002,Jerry McCracken,35,Male,1,Murder,4,6,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+1996,Michael Torrence,35,Male,1,Murder,3,6,White,Charleston,28,South,Lethal Injection,No,Yes,No,No
+1984,Elmo Sonnier,35,Male,1,Murder,2,6,White,Iberia Parish,15,South,Electrocution,No,No,No,No
+1987,Jimmy Wingo,35,Male,1,Murder,2,6,White,Lafayette Parish,15,South,Electrocution,No,No,No,No
+1998,Michael Long,35,Male,1,Murder,2,6,White,Muskogee,25,South,Lethal Injection,No,Yes,No,No
+2001,Jack Walker,35,Male,1,Murder,2,6,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+2005,Steven McHone,35,Male,1,Murder,2,6,White,Surry,20,South,Lethal Injection,No,No,No,No
+1991,Maurice Byrd,36,Male,2,Murder,4,6,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2002,Tony Walker,36,Male,2,Murder,2,6,Black,Morris,31,South,Lethal Injection,No,No,No,No
+2007,Carlos Granados,36,Male,3,Murder,2,6,Latino,Williamson,31,South,Lethal Injection,No,No,No,No
+2009,David Martinez,36,Male,3,Murder,2,6,Latino,Bexar,31,South,Lethal Injection,No,Yes,No,No
+2013,James DeRosa,36,Male,1,Murder,2,6,White,Le Flore,25,South,Lethal Injection,No,No,No,No
+2010,William Garner,37,Male,2,Murder,5,6,Black,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2002,Jay Neill,37,Male,1,Murder,4,6,White,Oklahoma,25,South,Lethal Injection,No,No,No,No
+1992,William Andrews,37,Male,2,Murder,3,6,White,Weber,32,West,Lethal Injection,No,No,No,No
+2000,Jeffrey Caldwell,37,Male,2,Murder,3,6,Black,Dallas,31,South,Lethal Injection,No,No,No,No
+2011,Andrew DeYoung,37,Male,1,Murder,3,6,White,Cobb,10,South,Lethal Injection,No,No,No,No
+2016,Daniel Lucas,37,Male,1,Murder,3,6,White,Jones,10,South,Lethal Injection,No,No,No,No
+2000,Dwayne Weeks,37,Male,2,Murder,2,6,Black,New Castle,7,South,Lethal Injection,No,No,No,No
+2008,Curtis Osborne,37,Male,2,Murder,2,6,Black,Spalding,10,South,Lethal Injection,No,No,No,No
+2008,Marco Chapman,37,Male,1,Murder,2,6,White,Fayette,14,South,Lethal Injection,No,Yes,No,No
+2007,Corey Hamilton,38,Male,2,Murder,4,6,White,Tulsa,25,South,Lethal Injection,No,No,No,No
+1996,Leo Jenkins,38,Male,1,Murder,2,6,White,Harris,31,South,Lethal Injection,No,Yes,No,No
+1998,Karla Tucker,38,Female,1,Murder,2,6,White,Harris,31,South,Lethal Injection,No,No,No,No
+1998,Andy Smith,38,Male,2,Murder,2,6,Black,Anderson,28,South,Lethal Injection,No,No,No,No
+1999,Harvey Green,38,Male,2,Murder,2,6,White,Pitt,20,South,Lethal Injection,No,No,No,No
+2000,Michael McBride,38,Male,1,Murder,2,6,White,Lubbock,31,South,Lethal Injection,No,No,No,No
+2010,Roderick Davie,38,Male,2,Murder,2,6,"1 White, 1 Black",Trumbull,24,Midwest,Lethal Injection,No,No,No,No
+2012,George Ochoa,38,Male,3,Murder,2,6,Latino,Oklahoma,25,South,Lethal Injection,No,No,No,No
+2013,Andrew Cook,38,Male,1,Murder,2,6,White,Monroe,10,South,Lethal Injection,No,No,No,No
+2000,Michael Clagett,39,Male,1,Murder,4,6,"2 White, 2 Asian",Virginia Beach City,33,South,Electrocution,No,No,No,No
+2003,Tommy Fortenberry,39,Male,1,Murder,4,6,White,Etowah,1,South,Lethal Injection,No,No,No,No
+1997,Richard Drinkard,39,Male,1,Murder,3,6,White,Harris,31,South,Lethal Injection,No,No,No,No
+1998,Tuan Nguyen,39,Male,5,Murder,3,6,White,Tulsa,25,South,Lethal Injection,No,No,No,Yes
+2014,Jose Villegas,39,Male,3,Murder,3,6,Latino,Nueces,31,South,Lethal Injection,No,No,No,No
+1986,David Funchess,39,Male,2,Murder,2,6,White,Duval,9,South,Electrocution,No,No,No,No
+1996,James Clark,39,Male,1,Murder,2,6,White,New Castle,7,South,Lethal Injection,No,Yes,No,No
+1996,Richard Oxford,39,Male,1,Murder,2,6,White,Platte,17,Midwest,Lethal Injection,No,No,No,No
+1998,David Cargill,39,Male,1,Murder,2,6,White,Bibb,10,South,Electrocution,No,No,No,No
+2001,Jeffrey Doughtie,39,Male,1,Murder,2,6,White,Nueces,31,South,Lethal Injection,No,No,No,No
+2007,Patrick Knight,39,Male,1,Murder,2,6,White,Randall,31,South,Lethal Injection,No,No,No,No
+1997,David Spence,40,Male,1,Murder,3,6,White,McLennan,31,South,Lethal Injection,No,No,No,No
+1998,Steven Renfro,40,Male,1,Murder,3,6,White,Harrison,31,South,Lethal Injection,No,Yes,No,No
+1998,Sammy Roberts,40,Male,1,Murder,3,6,"2 White, 1 Black",Berkeley,28,South,Lethal Injection,No,No,No,No
+2005,Frances Newton,40,Female,2,Murder,3,6,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2009,Curtis Moore,40,Male,2,Murder,3,6,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2012,Michael Hooper,40,Male,1,Murder,3,6,White,Canadian,25,South,Lethal Injection,No,No,No,No
+1990,Leonard Laws,40,Male,1,Murder,2,6,White,Schuyler,17,Midwest,Lethal Injection,No,Yes,No,No
+2004,Scott Mink,40,Male,1,Murder,2,6,White,Montgomery,24,Midwest,Lethal Injection,No,Yes,No,No
+2008,Derrick Sonnier,40,Male,2,Murder,2,6,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2012,Robert Harris,40,Male,2,Murder,2,6,"1 White, 1 Latino",Dallas,31,South,Lethal Injection,No,No,No,No
+2014,Earl Ringo,40,Male,2,Murder,2,6,White,Boone,17,Midwest,Lethal Injection,No,No,No,No
+2009,Virgil Martinez,41,Male,3,Murder,4,6,Latino,Brazoria,31,South,Lethal Injection,No,No,No,No
+2015,Arnold Prieto,41,Male,3,Murder,3,6,"1 White, 2 Latino",Bexar,31,South,Lethal Injection,No,No,No,No
+1996,William Flamer,41,Male,2,Murder,2,6,Black,Kent,7,South,Lethal Injection,No,No,No,No
+1996,William Parker,41,Male,1,Murder,2,6,White,Lincoln,2,South,Lethal Injection,No,No,No,No
+1996,Doyle Lucas,41,Male,1,Murder,2,6,White,York,28,South,Lethal Injection,No,Yes,No,No
+1998,Javier Cruz,41,Male,3,Murder,2,6,Black,Bexar,31,South,Lethal Injection,No,No,No,No
+2002,Windell Broussard,41,Male,2,Murder,2,6,Black,Jefferson,31,South,Lethal Injection,No,No,No,No
+2013,Vaugn Ross,41,Male,2,Murder,2,6,"1 White, 1 Black",Lubbock,31,South,Lethal Injection,No,No,No,No
+2000,Larry Robison,42,Male,1,Murder,5,6,White,Tarrant,31,South,Lethal Injection,No,No,No,No
+2011,Jason Williams,42,Male,1,Murder,4,6,White,Mobile,1,South,Lethal Injection,No,No,No,No
+1999,Johnie Cox,42,Male,1,Murder,3,6,White,White,2,South,Lethal Injection,No,No,No,No
+1996,Richard Moran,42,Male,1,Murder,2,6,White,Clark,23,West,Lethal Injection,No,No,No,No
+1996,Stephen Hatch,42,Male,1,Murder,2,6,White,Canadian,25,South,Lethal Injection,No,No,No,No
+1998,Jose Jesus Ceja,42,Male,3,Murder,2,6,"1 White, 1 Latino",Maricopa,3,West,Lethal Injection,No,No,No,No
+2003,John Smith,42,Male,1,Murder,2,6,White,Audrain,17,Midwest,Lethal Injection,No,Yes,No,No
+2006,Jesus Aguilar,42,Male,3,Murder,2,6,Latino,Cameron,31,South,Lethal Injection,No,No,No,No
+1995,Roger Stafford,43,Male,1,Murder,6,6,"4 White, 1 Black, 1 Latino",McClain,25,South,Lethal Injection,No,No,No,No
+1999,Mark Gardner,43,Male,1,Murder,3,6,White,Sebastian,2,South,Lethal Injection,No,No,No,No
+2005,Earl Richmond,43,Male,2,Murder,3,6,Black,Cumberland,20,South,Lethal Injection,No,No,No,No
+1999,Jaturun Siripongs,43,Male,5,Murder,2,6,Asian,Orange,4,West,Lethal Injection,No,No,No,Yes
+2013,Michael Yowell,43,Male,1,Murder,2,6,White,Lubbock,31,South,Lethal Injection,No,No,No,No
+1997,Eddie Johnson,44,Male,2,Murder,3,6,White,Aransas,31,South,Lethal Injection,No,No,No,No
+1990,George Gilmore,44,Male,1,Murder,2,6,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+1998,Kenneth Stewart,44,Male,1,Murder,2,6,White,Bedford,33,South,Electrocution,No,No,No,No
+2007,Daryl Holton,45,Male,1,Murder,4,6,"3 White, 1 Black",Bedford,30,South,Electrocution,No,Yes,No,No
+1996,Larry Lonchar,45,Male,1,Murder,3,6,White,DeKalb,10,South,Electrocution,No,No,No,No
+1994,Andre Deputy,45,Male,2,Murder,2,6,Black,Kent,7,South,Lethal Injection,No,No,No,No
+1999,Roy Ramsey,45,Male,2,Murder,2,6,White,Jackson,17,Midwest,Lethal Injection,No,No,No,No
+2011,William Boyd,45,Male,1,Murder,2,6,White,Calhoun,1,South,Lethal Injection,No,No,No,No
+2014,Willie Trottie,45,Male,2,Murder,2,6,Black,Harris,31,South,Lethal Injection,No,No,No,No
+2003,Joseph Trueblood,46,Male,1,Murder,3,6,White,Tippecanoe,13,Midwest,Lethal Injection,No,No,No,No
+1999,Desmond Jennings,46,Male,2,Murder,2,6,Black,Tarrant,31,South,Lethal Injection,No,No,No,No
+2012,Preston Hughes,46,Male,2,Murder,2,6,Black,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Randy Greenawalt,47,Male,1,Murder,4,6,White,Yuma,3,West,Lethal Injection,No,No,No,No
+2005,Donald Wallace,47,Male,1,Murder,4,6,White,Vigo,13,Midwest,Lethal Injection,No,No,No,No
+2012,Henry Jackson,47,Male,2,Murder,4,6,Black,Copiah,18,South,Lethal Injection,No,No,No,No
+1996,Fred Kornahrens,47,Male,1,Murder,3,6,White,Charleston,28,South,Lethal Injection,No,No,No,No
+2000,Gary Roll,47,Male,1,Murder,3,6,White,Boone,17,Midwest,Lethal Injection,No,No,No,No
+1998,Douglas Gretzler,47,Male,1,Murder,2,6,White,Pima,3,West,Lethal Injection,No,No,No,No
+2014,Robert Hendrix,47,Male,1,Murder,2,6,White,Lake,9,South,Lethal Injection,No,No,No,No
+2003,Newton Slawson,48,Male,1,Murder,4,6,White,Hillsborough,9,South,Lethal Injection,No,Yes,No,No
+2005,William Williams,48,Male,2,Murder,4,6,"3 White, 1 Black",Summit,24,Midwest,Lethal Injection,No,No,No,No
+1996,Keith Williams,48,Male,1,Murder,3,6,Latino,Merced,4,West,Lethal Injection,No,No,No,No
+2005,John Peoples,48,Male,1,Murder,3,6,White,Talladega,1,South,Lethal Injection,No,No,No,No
+2006,Gregory Summers,48,Male,1,Murder,3,6,White,Denton,31,South,Lethal Injection,No,No,No,No
+2008,David Hill,48,Male,1,Murder,3,6,"2 White, 1 Black",Aiken,28,South,Lethal Injection,No,Yes,No,No
+1999,D.H. Fleenor,48,Male,1,Murder,2,6,White,Jefferson,13,Midwest,Lethal Injection,No,No,No,No
+2000,Freddie Wright,48,Male,2,Murder,2,6,White,Mobile,1,South,Electrocution,No,No,No,No
+1990,Ronald Simmons,49,Male,1,Murder,16,6,White,Pope,2,South,Lethal Injection,No,Yes,No,No
+2003,Carl Isaacs,49,Male,1,Murder,6,6,White,Seminole,10,South,Lethal Injection,No,No,No,No
+2006,David Dawson,49,Male,1,Murder,3,6,White,Yellowstone,19,West,Lethal Injection,No,Yes,No,No
+2009,Matthew Wrinkles,49,Male,1,Murder,3,6,White,Vanderburgh,13,Midwest,Lethal Injection,No,No,No,No
+1996,Billy Bailey,49,Male,1,Murder,2,6,White,Kent,7,South,Hanging,No,No,No,No
+2008,James Reed,49,Male,2,Murder,2,6,Black,Charleston,28,South,Electrocution,No,No,No,No
+2015,Alfredo Prieto,49,Male,3,Murder,2,6,White,Fairfax,33,South,Lethal Injection,No,No,No,Yes
+1990,Charles Walker,50,Male,1,Murder,2,6,White,St. Clair,12,Midwest,Lethal Injection,No,Yes,No,No
+1998,John Noland,50,Male,1,Murder,2,6,White,Mecklenburg,20,South,Lethal Injection,No,No,No,No
+1999,Edward Harper,50,Male,1,Murder,2,6,White,Jefferson,14,South,Lethal Injection,No,Yes,No,No
+2001,Thomas Ervin,50,Male,1,Murder,2,6,White,Callaway,17,Midwest,Lethal Injection,No,No,No,No
+2004,Kelsey Patterson,50,Male,2,Murder,2,6,White,Anderson,31,South,Lethal Injection,No,No,No,No
+2005,Arthur Wise,51,Male,2,Murder,4,6,White,Aiken,28,South,Lethal Injection,No,Yes,No,No
+2005,Stanley Williams,51,Male,2,Murder,4,6,"1 White, 3 Asian",Los Angeles,4,West,Lethal Injection,No,No,No,No
+1999,Joseph Atkins,51,Male,1,Murder,2,6,Black,Charleston,28,South,Lethal Injection,No,No,No,No
+2010,Larry Wooten,51,Male,2,Murder,2,6,Black,Lamar,31,South,Lethal Injection,No,No,No,No
+2006,Danny Rolling,52,Male,1,Murder,5,6,"4 White, 1 Latino",Alachua,9,South,Lethal Injection,No,No,No,No
+2002,James Johnson,52,Male,1,Murder,4,6,White,Moniteau,17,Midwest,Lethal Injection,No,No,No,No
+2011,Benny Stevens,52,Male,1,Murder,4,6,White,Marion,18,South,Lethal Injection,No,No,No,No
+2002,Leonard Rojas,52,Male,3,Murder,2,6,"1 White, 1 Latino",Johnson,31,South,Lethal Injection,No,No,No,No
+2004,William Wickline,52,Male,1,Murder,2,6,White,Franklin,24,Midwest,Lethal Injection,No,No,No,No
+2012,Keith Thurmond,52,Male,1,Murder,2,6,White,Montgomery,31,South,Lethal Injection,No,No,No,No
+1983,John Smith,53,Male,1,Murder,2,6,White,Bibb,10,South,Electrocution,No,No,No,No
+1997,Eugene Perry,53,Male,1,Murder,2,6,White,Van Buren,2,South,Lethal Injection,No,No,No,No
+2000,Bert Hunter,53,Male,1,Murder,2,6,White,St. Louis,17,Midwest,Lethal Injection,No,No,No,No
+2001,Sahib Al-Mosawi,53,Male,6,Murder,2,6,,Oklahoma,25,South,Lethal Injection,No,No,No,Yes
+2016,Barney Fuller,53,Male,1,Murder,2,6,White,Houston County,31,South,Lethal Injection,No,Yes,No,No
+2014,John Middleton,54,Male,1,Murder,3,6,White,Harrison,17,Midwest,Lethal Injection,No,No,No,No
+2001,Jim Lowery,54,Male,1,Murder,2,6,White,Boone,13,Midwest,Lethal Injection,No,No,No,No
+1997,Ernest Baldree,55,Male,1,Murder,2,6,White,Navarro,31,South,Lethal Injection,No,No,No,No
+2007,Aaron Jones,55,Male,2,Murder,2,6,White,Blount,1,South,Lethal Injection,No,No,No,No
+2009,Steve Henley,55,Male,1,Murder,2,6,White,Jackson,30,South,Lethal Injection,No,No,No,No
+2014,Joseph Wood,55,Male,1,Murder,2,6,White,Pima,3,West,Lethal Injection,No,No,No,No
+2006,Jeffrey Lundgren,56,Male,1,Murder,5,6,White,Lake,24,Midwest,Lethal Injection,No,No,No,No
+1997,Harry Moore,56,Male,1,Murder,2,6,White,Marion,26,West,Lethal Injection,No,Yes,No,No
+2002,James Collier,56,Male,1,Murder,2,6,White,Wichita,31,South,Lethal Injection,No,No,No,No
+2009,Luke Williams,56,Male,1,Murder,2,6,White,Edgefield,28,South,Lethal Injection,No,No,No,No
+2004,James Hudson,57,Male,1,Murder,3,6,White,Halifax,33,South,Lethal Injection,No,Yes,No,No
+2008,Alvin Kelly,57,Male,1,Murder,3,6,White,Gregg,31,South,Lethal Injection,No,No,No,No
+2005,Kenneth Boyd,57,Male,1,Murder,2,6,White,Rockingham,20,South,Lethal Injection,No,No,No,No
+2006,Marvin Bieghler,58,Male,1,Murder,2,6,White,Howard,13,Midwest,Lethal Injection,No,No,No,No
+2016,Coy Wesbrook,58,Male,1,Murder,2,6,"1 White, 1 Latino",Harris,31,South,Lethal Injection,No,No,No,No
+2002,William Putman,59,Male,1,Murder,2,6,White,Laurens,10,South,Lethal Injection,No,No,No,No
+2010,Julius Young,60,Male,2,Murder,2,6,Black,Tulsa,25,South,Lethal Injection,No,No,No,No
+2003,Earl Bramblett,61,Male,1,Murder,4,6,White,Roanoke,33,South,Electrocution,No,No,No,No
+2003,Richard Duncan,61,Male,1,Murder,2,6,White,Harris,31,South,Lethal Injection,No,No,No,No
+1997,Walter Hill,62,Male,2,Murder,3,6,Black,Jefferson,1,South,Electrocution,No,No,No,No
+2003,Robert Knighton,62,Male,1,Murder,2,6,White,Noble,25,South,Lethal Injection,No,No,No,No
+2001,Fred Gilreath,63,Male,1,Murder,2,6,White,Cobb,10,South,Lethal Injection,No,No,No,No
+2011,Daniel Bedford,63,Male,1,Murder,2,6,White,Hamilton,24,Midwest,Lethal Injection,No,No,No,No
+2016,Earl Forrest,66,Male,1,Murder,3,6,White,Platte,17,Midwest,Lethal Injection,No,No,No,No
+2006,Clarence Allen,76,Male,4,Murder,3,6,White,Glenn,4,West,Lethal Injection,No,No,No,No
